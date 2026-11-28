@@ -7503,6 +7503,22 @@
       "gif_path": "output/animation_493.gif",
       "created_at": "2026-11-28T11:15:54.923342",
       "frame_count": 3
+    },
+    {
+      "gif_number": 470,
+      "icon_ids": [
+        494,
+        495,
+        496
+      ],
+      "icon_names": [
+        "online health check",
+        "medical app for smartphones",
+        "affordable medicine"
+      ],
+      "gif_path": "output/animation_494.gif",
+      "created_at": "2026-11-28T17:16:01.987647",
+      "frame_count": 3
     }
   ]
 }
