@@ -3002,7 +3002,20 @@
       "template": 1,
       "facebook_video_id": "2721195001680829",
       "posted_at": "2026-11-28T22:03:26.414948"
+    },
+    {
+      "gif_number": 232,
+      "gif_path": "output/animation_233.gif",
+      "mp4_path": "output/animation_233.mp4",
+      "icon_names": [
+        "orthopedic mattress",
+        "electric wheelchair",
+        "walking sticks"
+      ],
+      "template": 2,
+      "facebook_video_id": "1623209265587769",
+      "posted_at": "2026-11-28T23:03:29.547601"
     }
   ],
-  "posts_count": 231
+  "posts_count": 232
 }
