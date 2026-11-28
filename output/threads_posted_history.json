@@ -3827,7 +3827,20 @@
       "template": 3,
       "threads_post_id": "18488157541112994",
       "posted_at": "2026-11-28T09:22:19.596437"
+    },
+    {
+      "gif_number": 279,
+      "gif_path": "output/animation_302.gif",
+      "mp4_path": "output/animation_302.mp4",
+      "icon_names": [
+        "conversation",
+        "psychologist",
+        "vacation"
+      ],
+      "template": 4,
+      "threads_post_id": "18600553459069220",
+      "posted_at": "2026-11-28T19:22:18.986900"
     }
   ],
-  "posts_count": 278
+  "posts_count": 279
 }
