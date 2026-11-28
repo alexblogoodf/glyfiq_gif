@@ -2989,7 +2989,20 @@
       "template": 5,
       "facebook_video_id": "2720188738441801",
       "posted_at": "2026-11-27T23:03:30.151511"
+    },
+    {
+      "gif_number": 231,
+      "gif_path": "output/animation_232.gif",
+      "mp4_path": "output/animation_232.mp4",
+      "icon_names": [
+        "compression stockings",
+        "orthopedic mattress",
+        "electric wheelchair"
+      ],
+      "template": 1,
+      "facebook_video_id": "2721195001680829",
+      "posted_at": "2026-11-28T22:03:26.414948"
     }
   ],
-  "posts_count": 230
+  "posts_count": 231
 }
