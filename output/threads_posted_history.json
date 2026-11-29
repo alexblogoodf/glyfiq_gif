@@ -3853,7 +3853,20 @@
       "template": 5,
       "threads_post_id": "17987382593903963",
       "posted_at": "2026-11-28T23:22:18.426468"
+    },
+    {
+      "gif_number": 281,
+      "gif_path": "output/animation_304.gif",
+      "mp4_path": "output/animation_304.mp4",
+      "icon_names": [
+        "vacation",
+        "mental clarity",
+        "tablet"
+      ],
+      "template": 1,
+      "threads_post_id": "18138701897504690",
+      "posted_at": "2026-11-29T09:22:18.592219"
     }
   ],
-  "posts_count": 280
+  "posts_count": 281
 }
