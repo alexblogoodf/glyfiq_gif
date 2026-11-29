@@ -2747,7 +2747,19 @@
       ],
       "template": 4,
       "posted_at": "2026-11-29T22:17:34.796190"
+    },
+    {
+      "gif_number": 230,
+      "gif_path": "output/animation_231.gif",
+      "mp4_path": "output/animation_231.mp4",
+      "icon_names": [
+        "scoliosis",
+        "compression stockings",
+        "orthopedic mattress"
+      ],
+      "template": 5,
+      "posted_at": "2026-11-29T23:17:36.197111"
     }
   ],
-  "posts_count": 229
+  "posts_count": 230
 }
