@@ -1019,7 +1019,19 @@
       "template": 5,
       "title": "Coins, Money cash & Woman silhouette — Which One Do You Need?",
       "posted_at": "2026-11-28T19:52:10.462851"
+    },
+    {
+      "gif_number": 86,
+      "gif_path": "output/animation_86.gif",
+      "icon_names": [
+        "money cash",
+        "woman silhouette",
+        "germs"
+      ],
+      "template": 1,
+      "title": "Money cash, Woman silhouette & Germs — Medical & Health Icons",
+      "posted_at": "2026-11-29T20:19:24.092082"
     }
   ],
-  "posts_count": 85
+  "posts_count": 86
 }
