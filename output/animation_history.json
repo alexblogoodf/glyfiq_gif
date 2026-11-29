@@ -7567,6 +7567,22 @@
       "gif_path": "output/animation_497.gif",
       "created_at": "2026-11-29T11:15:56.595406",
       "frame_count": 3
+    },
+    {
+      "gif_number": 474,
+      "icon_ids": [
+        498,
+        499,
+        500
+      ],
+      "icon_names": [
+        "remote healthcare",
+        "chat with a doctor",
+        "video call with a doctor"
+      ],
+      "gif_path": "output/animation_498.gif",
+      "created_at": "2026-11-29T17:16:03.162510",
+      "frame_count": 3
     }
   ]
 }
