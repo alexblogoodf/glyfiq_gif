@@ -3866,7 +3866,20 @@
       "template": 1,
       "threads_post_id": "18138701897504690",
       "posted_at": "2026-11-29T09:22:18.592219"
+    },
+    {
+      "gif_number": 282,
+      "gif_path": "output/animation_305.gif",
+      "mp4_path": "output/animation_305.mp4",
+      "icon_names": [
+        "mental clarity",
+        "tablet",
+        "sleeplessness"
+      ],
+      "template": 2,
+      "threads_post_id": "17912519907323945",
+      "posted_at": "2026-11-29T19:22:24.686130"
     }
   ],
-  "posts_count": 281
+  "posts_count": 282
 }
