@@ -7535,6 +7535,22 @@
       "gif_path": "output/animation_495.gif",
       "created_at": "2026-11-28T23:16:00.239004",
       "frame_count": 3
+    },
+    {
+      "gif_number": 472,
+      "icon_ids": [
+        496,
+        497,
+        498
+      ],
+      "icon_names": [
+        "affordable medicine",
+        "health check",
+        "remote healthcare"
+      ],
+      "gif_path": "output/animation_496.gif",
+      "created_at": "2026-11-29T05:16:01.254274",
+      "frame_count": 3
     }
   ]
 }
