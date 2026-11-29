@@ -3093,7 +3093,20 @@
       "template": 3,
       "buffer_post_id": "6b0b617c5d4376bde3e7b54d",
       "posted_at": "2026-11-28T23:20:34.305746"
+    },
+    {
+      "gif_number": 239,
+      "gif_path": "output/animation_240.gif",
+      "mp4_path": "output/animation_240.mp4",
+      "icon_names": [
+        "knee-joint",
+        "rehabilitation",
+        "vertebrae of the spine"
+      ],
+      "template": 4,
+      "buffer_post_id": "6b0c7abeccd8867028217e11",
+      "posted_at": "2026-11-29T19:20:36.942960"
     }
   ],
-  "posts_count": 238
+  "posts_count": 239
 }
