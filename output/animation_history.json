@@ -7583,6 +7583,22 @@
       "gif_path": "output/animation_498.gif",
       "created_at": "2026-11-29T17:16:03.162510",
       "frame_count": 3
+    },
+    {
+      "gif_number": 475,
+      "icon_ids": [
+        499,
+        500,
+        501
+      ],
+      "icon_names": [
+        "chat with a doctor",
+        "video call with a doctor",
+        "health app"
+      ],
+      "gif_path": "output/animation_499.gif",
+      "created_at": "2026-11-29T23:16:02.375861",
+      "frame_count": 3
     }
   ]
 }
