@@ -3028,7 +3028,20 @@
       "template": 3,
       "facebook_video_id": "2744927745961861",
       "posted_at": "2026-11-29T22:03:29.824820"
+    },
+    {
+      "gif_number": 234,
+      "gif_path": "output/animation_235.gif",
+      "mp4_path": "output/animation_235.mp4",
+      "icon_names": [
+        "walking sticks",
+        "walkers",
+        "orthopedic pillow"
+      ],
+      "template": 4,
+      "facebook_video_id": "1945206836912308",
+      "posted_at": "2026-11-29T23:03:27.652270"
     }
   ],
-  "posts_count": 233
+  "posts_count": 234
 }
