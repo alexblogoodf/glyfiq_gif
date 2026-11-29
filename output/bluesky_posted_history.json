@@ -1396,7 +1396,18 @@
       ],
       "template": 2,
       "posted_at": "2026-11-29T11:19:34.991443"
+    },
+    {
+      "gif_number": 128,
+      "gif_path": "output/animation_128.gif",
+      "icon_names": [
+        "burnout head",
+        "burnout man",
+        "asthma"
+      ],
+      "template": 3,
+      "posted_at": "2026-11-29T17:19:33.412729"
     }
   ],
-  "posts_count": 127
+  "posts_count": 128
 }
