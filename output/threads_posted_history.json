@@ -3879,7 +3879,20 @@
       "template": 2,
       "threads_post_id": "17912519907323945",
       "posted_at": "2026-11-29T19:22:24.686130"
+    },
+    {
+      "gif_number": 283,
+      "gif_path": "output/animation_306.gif",
+      "mp4_path": "output/animation_306.mp4",
+      "icon_names": [
+        "tablet",
+        "sleeplessness",
+        "sleeping pillow"
+      ],
+      "template": 3,
+      "threads_post_id": "17994501300117343",
+      "posted_at": "2026-11-29T23:22:19.052892"
     }
   ],
-  "posts_count": 282
+  "posts_count": 283
 }
