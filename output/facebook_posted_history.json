@@ -3015,7 +3015,20 @@
       "template": 2,
       "facebook_video_id": "1623209265587769",
       "posted_at": "2026-11-28T23:03:29.547601"
+    },
+    {
+      "gif_number": 233,
+      "gif_path": "output/animation_234.gif",
+      "mp4_path": "output/animation_234.mp4",
+      "icon_names": [
+        "electric wheelchair",
+        "walking sticks",
+        "walkers"
+      ],
+      "template": 3,
+      "facebook_video_id": "2744927745961861",
+      "posted_at": "2026-11-29T22:03:29.824820"
     }
   ],
-  "posts_count": 232
+  "posts_count": 233
 }
