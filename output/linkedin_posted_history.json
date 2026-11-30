@@ -2771,7 +2771,19 @@
       ],
       "template": 1,
       "posted_at": "2026-11-30T22:17:40.655046"
+    },
+    {
+      "gif_number": 232,
+      "gif_path": "output/animation_233.gif",
+      "mp4_path": "output/animation_233.mp4",
+      "icon_names": [
+        "orthopedic mattress",
+        "electric wheelchair",
+        "walking sticks"
+      ],
+      "template": 2,
+      "posted_at": "2026-11-30T23:17:42.703001"
     }
   ],
-  "posts_count": 231
+  "posts_count": 232
 }
