@@ -3905,7 +3905,20 @@
       "template": 4,
       "threads_post_id": "18096371990698221",
       "posted_at": "2026-11-30T09:22:19.963776"
+    },
+    {
+      "gif_number": 285,
+      "gif_path": "output/animation_308.gif",
+      "mp4_path": "output/animation_308.mp4",
+      "icon_names": [
+        "sleeping pillow",
+        "spa",
+        "cocktail"
+      ],
+      "template": 5,
+      "threads_post_id": "18099359297664041",
+      "posted_at": "2026-11-30T19:22:26.721793"
     }
   ],
-  "posts_count": 284
+  "posts_count": 285
 }
