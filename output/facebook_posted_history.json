@@ -3054,7 +3054,20 @@
       "template": 5,
       "facebook_video_id": "2699225753840644",
       "posted_at": "2026-11-30T22:03:28.728529"
+    },
+    {
+      "gif_number": 236,
+      "gif_path": "output/animation_237.gif",
+      "mp4_path": "output/animation_237.mp4",
+      "icon_names": [
+        "orthopedic pillow",
+        "crutches",
+        "broken arm"
+      ],
+      "template": 1,
+      "facebook_video_id": "1184809330568858",
+      "posted_at": "2026-11-30T23:03:33.796842"
     }
   ],
-  "posts_count": 235
+  "posts_count": 236
 }
