@@ -3892,7 +3892,20 @@
       "template": 3,
       "threads_post_id": "17994501300117343",
       "posted_at": "2026-11-29T23:22:19.052892"
+    },
+    {
+      "gif_number": 284,
+      "gif_path": "output/animation_307.gif",
+      "mp4_path": "output/animation_307.mp4",
+      "icon_names": [
+        "sleeplessness",
+        "sleeping pillow",
+        "spa"
+      ],
+      "template": 4,
+      "threads_post_id": "18096371990698221",
+      "posted_at": "2026-11-30T09:22:19.963776"
     }
   ],
-  "posts_count": 283
+  "posts_count": 284
 }
