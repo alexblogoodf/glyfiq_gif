@@ -1429,7 +1429,18 @@
       ],
       "template": 5,
       "posted_at": "2026-11-30T05:19:34.712370"
+    },
+    {
+      "gif_number": 131,
+      "gif_path": "output/animation_131.gif",
+      "icon_names": [
+        "dyspnea",
+        "wheezing",
+        "cough"
+      ],
+      "template": 1,
+      "posted_at": "2026-11-30T11:19:34.927201"
     }
   ],
-  "posts_count": 130
+  "posts_count": 131
 }
