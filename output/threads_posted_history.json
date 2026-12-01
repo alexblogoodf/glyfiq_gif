@@ -3944,7 +3944,20 @@
       "template": 2,
       "threads_post_id": "18107488022547353",
       "posted_at": "2026-12-01T09:22:18.475223"
+    },
+    {
+      "gif_number": 288,
+      "gif_path": "output/animation_311.gif",
+      "mp4_path": "output/animation_311.mp4",
+      "icon_names": [
+        "microscope slides",
+        "prize",
+        "thermal camera"
+      ],
+      "template": 3,
+      "threads_post_id": "18120045413039411",
+      "posted_at": "2026-12-01T19:22:24.036644"
     }
   ],
-  "posts_count": 287
+  "posts_count": 288
 }
