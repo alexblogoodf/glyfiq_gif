@@ -3080,7 +3080,20 @@
       "template": 2,
       "facebook_video_id": "1213536118314880",
       "posted_at": "2026-12-01T22:03:28.331045"
+    },
+    {
+      "gif_number": 238,
+      "gif_path": "output/animation_239.gif",
+      "mp4_path": "output/animation_239.mp4",
+      "icon_names": [
+        "broken arm",
+        "knee-joint",
+        "rehabilitation"
+      ],
+      "template": 3,
+      "facebook_video_id": "2060238844694990",
+      "posted_at": "2026-12-01T23:03:46.797247"
     }
   ],
-  "posts_count": 237
+  "posts_count": 238
 }
