@@ -7711,6 +7711,22 @@
       "gif_path": "output/animation_506.gif",
       "created_at": "2026-12-01T17:16:02.578118",
       "frame_count": 3
+    },
+    {
+      "gif_number": 483,
+      "icon_ids": [
+        507,
+        508,
+        509
+      ],
+      "icon_names": [
+        "daytime sleepiness",
+        "headache",
+        "cpap therapy"
+      ],
+      "gif_path": "output/animation_507.gif",
+      "created_at": "2026-12-01T23:15:57.395000",
+      "frame_count": 3
     }
   ]
 }
