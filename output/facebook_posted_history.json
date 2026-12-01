@@ -3067,7 +3067,20 @@
       "template": 1,
       "facebook_video_id": "1184809330568858",
       "posted_at": "2026-11-30T23:03:33.796842"
+    },
+    {
+      "gif_number": 237,
+      "gif_path": "output/animation_238.gif",
+      "mp4_path": "output/animation_238.mp4",
+      "icon_names": [
+        "crutches",
+        "broken arm",
+        "knee-joint"
+      ],
+      "template": 2,
+      "facebook_video_id": "1213536118314880",
+      "posted_at": "2026-12-01T22:03:28.331045"
     }
   ],
-  "posts_count": 236
+  "posts_count": 237
 }
