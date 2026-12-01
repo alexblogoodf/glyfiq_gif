@@ -1484,7 +1484,18 @@
       ],
       "template": 5,
       "posted_at": "2026-12-01T11:19:37.403083"
+    },
+    {
+      "gif_number": 136,
+      "gif_path": "output/animation_136.gif",
+      "icon_names": [
+        "asthma attack",
+        "diaphragm",
+        "hives"
+      ],
+      "template": 1,
+      "posted_at": "2026-12-01T17:19:38.341498"
     }
   ],
-  "posts_count": 135
+  "posts_count": 136
 }
