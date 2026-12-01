@@ -1462,7 +1462,18 @@
       ],
       "template": 3,
       "posted_at": "2026-11-30T23:19:37.252529"
+    },
+    {
+      "gif_number": 134,
+      "gif_path": "output/animation_134.gif",
+      "icon_names": [
+        "chest pain",
+        "allergen",
+        "asthma attack"
+      ],
+      "template": 4,
+      "posted_at": "2026-12-01T05:19:35.779217"
     }
   ],
-  "posts_count": 133
+  "posts_count": 134
 }
