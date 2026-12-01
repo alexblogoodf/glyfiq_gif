@@ -2783,7 +2783,19 @@
       ],
       "template": 2,
       "posted_at": "2026-11-30T23:17:42.703001"
+    },
+    {
+      "gif_number": 233,
+      "gif_path": "output/animation_234.gif",
+      "mp4_path": "output/animation_234.mp4",
+      "icon_names": [
+        "electric wheelchair",
+        "walking sticks",
+        "walkers"
+      ],
+      "template": 3,
+      "posted_at": "2026-12-01T22:17:44.125045"
     }
   ],
-  "posts_count": 232
+  "posts_count": 233
 }
