@@ -1043,7 +1043,19 @@
       "template": 2,
       "title": "Woman silhouette, Germs & Petri dish — Glyfiq Figma & Framer Plugin",
       "posted_at": "2026-12-01T01:42:27.538510"
+    },
+    {
+      "gif_number": 88,
+      "gif_path": "output/animation_88.gif",
+      "icon_names": [
+        "germs",
+        "petri dish",
+        "RNA/DNA purifier"
+      ],
+      "template": 3,
+      "title": "Germs, Petri dish & RNA/DNA purifier — Healthcare UI Icons",
+      "posted_at": "2026-12-02T10:37:45.121291"
     }
   ],
-  "posts_count": 87
+  "posts_count": 88
 }
