@@ -1528,7 +1528,18 @@
       ],
       "template": 4,
       "posted_at": "2026-12-02T11:19:44.863080"
+    },
+    {
+      "gif_number": 140,
+      "gif_path": "output/animation_140.gif",
+      "icon_names": [
+        "healthy bronchus",
+        "inflamed bronchus",
+        "peak flow meter"
+      ],
+      "template": 5,
+      "posted_at": "2026-12-02T17:19:37.717218"
     }
   ],
-  "posts_count": 139
+  "posts_count": 140
 }
