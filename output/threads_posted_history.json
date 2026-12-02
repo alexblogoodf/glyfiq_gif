@@ -3996,7 +3996,20 @@
       "template": 1,
       "threads_post_id": "18151641877584540",
       "posted_at": "2026-12-02T19:22:24.819400"
+    },
+    {
+      "gif_number": 292,
+      "gif_path": "output/animation_315.gif",
+      "mp4_path": "output/animation_315.mp4",
+      "icon_names": [
+        "man in mask",
+        "woman in mask",
+        "social distancing"
+      ],
+      "template": 2,
+      "threads_post_id": "18108118571544657",
+      "posted_at": "2026-12-02T23:22:18.930508"
     }
   ],
-  "posts_count": 291
+  "posts_count": 292
 }
