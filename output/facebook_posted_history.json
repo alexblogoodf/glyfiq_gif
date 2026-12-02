@@ -3106,7 +3106,20 @@
       "template": 4,
       "facebook_video_id": "1478054455387962",
       "posted_at": "2026-12-02T22:03:35.643485"
+    },
+    {
+      "gif_number": 240,
+      "gif_path": "output/animation_241.gif",
+      "mp4_path": "output/animation_241.mp4",
+      "icon_names": [
+        "rehabilitation",
+        "vertebrae of the spine",
+        "bone fracture"
+      ],
+      "template": 5,
+      "facebook_video_id": "2078058672850287",
+      "posted_at": "2026-12-02T23:03:34.344862"
     }
   ],
-  "posts_count": 239
+  "posts_count": 240
 }
