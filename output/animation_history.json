@@ -7727,6 +7727,22 @@
       "gif_path": "output/animation_507.gif",
       "created_at": "2026-12-01T23:15:57.395000",
       "frame_count": 3
+    },
+    {
+      "gif_number": 484,
+      "icon_ids": [
+        508,
+        509,
+        510
+      ],
+      "icon_names": [
+        "headache",
+        "cpap therapy",
+        "meditation"
+      ],
+      "gif_path": "output/animation_508.gif",
+      "created_at": "2026-12-02T05:16:24.428452",
+      "frame_count": 3
     }
   ]
 }
