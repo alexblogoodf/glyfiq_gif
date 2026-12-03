@@ -7839,6 +7839,22 @@
       "gif_path": "output/animation_514.gif",
       "created_at": "2026-12-03T17:16:08.364842",
       "frame_count": 3
+    },
+    {
+      "gif_number": 491,
+      "icon_ids": [
+        515,
+        516,
+        517
+      ],
+      "icon_names": [
+        "sleeper",
+        "circadian rhythm",
+        "calm music"
+      ],
+      "gif_path": "output/animation_515.gif",
+      "created_at": "2026-12-03T23:16:12.539961",
+      "frame_count": 3
     }
   ]
 }
