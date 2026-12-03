@@ -2771,7 +2771,18 @@
       ],
       "template": 2,
       "posted_at": "2026-12-03T13:05:39.348002"
+    },
+    {
+      "gif_number": 253,
+      "gif_path": "output/animation_265.gif",
+      "icon_names": [
+        "tired person sitting",
+        "positive report",
+        "negative report"
+      ],
+      "template": 3,
+      "posted_at": "2026-12-03T23:05:36.310746"
     }
   ],
-  "posts_count": 252
+  "posts_count": 253
 }
