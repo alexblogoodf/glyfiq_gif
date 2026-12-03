@@ -4035,7 +4035,20 @@
       "template": 4,
       "threads_post_id": "17946595761099955",
       "posted_at": "2026-12-03T19:22:28.200198"
+    },
+    {
+      "gif_number": 295,
+      "gif_path": "output/animation_318.gif",
+      "mp4_path": "output/animation_318.mp4",
+      "icon_names": [
+        "online meeting",
+        "elbow greeting",
+        "sanitizer"
+      ],
+      "template": 5,
+      "threads_post_id": "17860549131697191",
+      "posted_at": "2026-12-03T23:22:19.428605"
     }
   ],
-  "posts_count": 294
+  "posts_count": 295
 }
