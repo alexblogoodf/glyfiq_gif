@@ -7791,6 +7791,22 @@
       "gif_path": "output/animation_511.gif",
       "created_at": "2026-12-02T23:16:12.831450",
       "frame_count": 3
+    },
+    {
+      "gif_number": 488,
+      "icon_ids": [
+        512,
+        513,
+        514
+      ],
+      "icon_names": [
+        "sleep mask",
+        "orthopedic pillow",
+        "sleeping aid"
+      ],
+      "gif_path": "output/animation_512.gif",
+      "created_at": "2026-12-03T05:16:18.511858",
+      "frame_count": 3
     }
   ]
 }
