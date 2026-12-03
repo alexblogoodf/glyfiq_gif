@@ -3132,7 +3132,20 @@
       "template": 1,
       "facebook_video_id": "3835881323237874",
       "posted_at": "2026-12-03T22:03:31.337930"
+    },
+    {
+      "gif_number": 242,
+      "gif_path": "output/animation_243.gif",
+      "mp4_path": "output/animation_243.mp4",
+      "icon_names": [
+        "bone fracture",
+        "x-ray",
+        "orthopedics"
+      ],
+      "template": 2,
+      "facebook_video_id": "1851149402749200",
+      "posted_at": "2026-12-03T23:03:33.621237"
     }
   ],
-  "posts_count": 241
+  "posts_count": 242
 }
