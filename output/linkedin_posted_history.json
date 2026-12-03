@@ -2831,7 +2831,19 @@
       ],
       "template": 1,
       "posted_at": "2026-12-02T23:17:36.454009"
+    },
+    {
+      "gif_number": 237,
+      "gif_path": "output/animation_238.gif",
+      "mp4_path": "output/animation_238.mp4",
+      "icon_names": [
+        "crutches",
+        "broken arm",
+        "knee-joint"
+      ],
+      "template": 2,
+      "posted_at": "2026-12-03T22:17:34.128587"
     }
   ],
-  "posts_count": 236
+  "posts_count": 237
 }
