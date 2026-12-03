@@ -4022,7 +4022,20 @@
       "template": 3,
       "threads_post_id": "18341946079260709",
       "posted_at": "2026-12-03T09:22:20.935266"
+    },
+    {
+      "gif_number": 294,
+      "gif_path": "output/animation_317.gif",
+      "mp4_path": "output/animation_317.mp4",
+      "icon_names": [
+        "social distancing",
+        "online meeting",
+        "elbow greeting"
+      ],
+      "template": 4,
+      "threads_post_id": "17946595761099955",
+      "posted_at": "2026-12-03T19:22:28.200198"
     }
   ],
-  "posts_count": 293
+  "posts_count": 294
 }
