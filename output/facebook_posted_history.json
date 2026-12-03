@@ -3119,7 +3119,20 @@
       "template": 5,
       "facebook_video_id": "2078058672850287",
       "posted_at": "2026-12-02T23:03:34.344862"
+    },
+    {
+      "gif_number": 241,
+      "gif_path": "output/animation_242.gif",
+      "mp4_path": "output/animation_242.mp4",
+      "icon_names": [
+        "vertebrae of the spine",
+        "bone fracture",
+        "x-ray"
+      ],
+      "template": 1,
+      "facebook_video_id": "3835881323237874",
+      "posted_at": "2026-12-03T22:03:31.337930"
     }
   ],
-  "posts_count": 240
+  "posts_count": 241
 }
