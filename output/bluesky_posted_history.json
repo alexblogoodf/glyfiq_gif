@@ -1583,7 +1583,18 @@
       ],
       "template": 4,
       "posted_at": "2026-12-03T17:19:36.512591"
+    },
+    {
+      "gif_number": 145,
+      "gif_path": "output/animation_145.gif",
+      "icon_names": [
+        "drowsiness",
+        "syringe and ampoule",
+        "pill"
+      ],
+      "template": 5,
+      "posted_at": "2026-12-03T23:19:34.247510"
     }
   ],
-  "posts_count": 144
+  "posts_count": 145
 }
