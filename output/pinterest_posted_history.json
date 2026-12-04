@@ -1067,7 +1067,19 @@
       "template": 4,
       "title": "Petri dish, RNA/DNA purifier & PCR amplifier — Part of 6,000+ Medical Icons",
       "posted_at": "2026-12-03T14:55:48.438555"
+    },
+    {
+      "gif_number": 90,
+      "gif_path": "output/animation_90.gif",
+      "icon_names": [
+        "RNA/DNA purifier",
+        "PCR amplifier",
+        "tube check mark"
+      ],
+      "template": 5,
+      "title": "RNA/DNA purifier, PCR amplifier & Tube check mark — Which One Do You Need?",
+      "posted_at": "2026-12-04T09:34:57.858527"
     }
   ],
-  "posts_count": 89
+  "posts_count": 90
 }
