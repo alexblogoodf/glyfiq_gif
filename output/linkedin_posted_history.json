@@ -2867,7 +2867,19 @@
       ],
       "template": 4,
       "posted_at": "2026-12-04T22:17:34.752137"
+    },
+    {
+      "gif_number": 240,
+      "gif_path": "output/animation_241.gif",
+      "mp4_path": "output/animation_241.mp4",
+      "icon_names": [
+        "rehabilitation",
+        "vertebrae of the spine",
+        "bone fracture"
+      ],
+      "template": 5,
+      "posted_at": "2026-12-04T23:17:34.633229"
     }
   ],
-  "posts_count": 239
+  "posts_count": 240
 }
