@@ -4074,7 +4074,20 @@
       "template": 2,
       "threads_post_id": "18148455295716591",
       "posted_at": "2026-12-04T19:22:23.507143"
+    },
+    {
+      "gif_number": 298,
+      "gif_path": "output/animation_321.gif",
+      "mp4_path": "output/animation_321.mp4",
+      "icon_names": [
+        "ICU ventilator",
+        "oxygen mask",
+        "new normal"
+      ],
+      "template": 3,
+      "threads_post_id": "17987946737898252",
+      "posted_at": "2026-12-04T23:22:24.067293"
     }
   ],
-  "posts_count": 297
+  "posts_count": 298
 }
