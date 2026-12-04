@@ -3145,7 +3145,20 @@
       "template": 2,
       "facebook_video_id": "1851149402749200",
       "posted_at": "2026-12-03T23:03:33.621237"
+    },
+    {
+      "gif_number": 243,
+      "gif_path": "output/animation_244.gif",
+      "mp4_path": "output/animation_244.mp4",
+      "icon_names": [
+        "x-ray",
+        "orthopedics",
+        "mammography machine"
+      ],
+      "template": 3,
+      "facebook_video_id": "1163980439497720",
+      "posted_at": "2026-12-04T22:03:35.470170"
     }
   ],
-  "posts_count": 242
+  "posts_count": 243
 }
