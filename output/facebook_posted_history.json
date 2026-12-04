@@ -3158,7 +3158,20 @@
       "template": 3,
       "facebook_video_id": "1163980439497720",
       "posted_at": "2026-12-04T22:03:35.470170"
+    },
+    {
+      "gif_number": 244,
+      "gif_path": "output/animation_245.gif",
+      "mp4_path": "output/animation_245.mp4",
+      "icon_names": [
+        "orthopedics",
+        "mammography machine",
+        "ultrasound"
+      ],
+      "template": 4,
+      "facebook_video_id": "1868112014389582",
+      "posted_at": "2026-12-04T23:03:29.258715"
     }
   ],
-  "posts_count": 243
+  "posts_count": 244
 }
