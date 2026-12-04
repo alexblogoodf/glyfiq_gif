@@ -1605,7 +1605,18 @@
       ],
       "template": 1,
       "posted_at": "2026-12-04T05:19:36.758644"
+    },
+    {
+      "gif_number": 147,
+      "gif_path": "output/animation_147.gif",
+      "icon_names": [
+        "pill",
+        "laboratory",
+        "microscope and virus"
+      ],
+      "template": 2,
+      "posted_at": "2026-12-04T11:19:36.231383"
     }
   ],
-  "posts_count": 146
+  "posts_count": 147
 }
