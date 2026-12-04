@@ -7887,6 +7887,22 @@
       "gif_path": "output/animation_517.gif",
       "created_at": "2026-12-04T17:16:09.897716",
       "frame_count": 3
+    },
+    {
+      "gif_number": 494,
+      "icon_ids": [
+        518,
+        519,
+        520
+      ],
+      "icon_names": [
+        "hypertension",
+        "smart sleep mask",
+        "sewage treatment"
+      ],
+      "gif_path": "output/animation_518.gif",
+      "created_at": "2026-12-04T23:16:05.677650",
+      "frame_count": 3
     }
   ]
 }
