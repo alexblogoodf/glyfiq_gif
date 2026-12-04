@@ -2855,7 +2855,19 @@
       ],
       "template": 3,
       "posted_at": "2026-12-03T23:17:37.519854"
+    },
+    {
+      "gif_number": 239,
+      "gif_path": "output/animation_240.gif",
+      "mp4_path": "output/animation_240.mp4",
+      "icon_names": [
+        "knee-joint",
+        "rehabilitation",
+        "vertebrae of the spine"
+      ],
+      "template": 4,
+      "posted_at": "2026-12-04T22:17:34.752137"
     }
   ],
-  "posts_count": 238
+  "posts_count": 239
 }
