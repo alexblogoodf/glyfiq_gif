@@ -7871,6 +7871,22 @@
       "gif_path": "output/animation_516.gif",
       "created_at": "2026-12-04T11:16:00.485912",
       "frame_count": 3
+    },
+    {
+      "gif_number": 493,
+      "icon_ids": [
+        517,
+        518,
+        519
+      ],
+      "icon_names": [
+        "calm music",
+        "hypertension",
+        "smart sleep mask"
+      ],
+      "gif_path": "output/animation_517.gif",
+      "created_at": "2026-12-04T17:16:09.897716",
+      "frame_count": 3
     }
   ]
 }
