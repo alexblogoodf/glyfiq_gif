@@ -2891,7 +2891,19 @@
       ],
       "template": 1,
       "posted_at": "2026-12-05T22:17:42.617012"
+    },
+    {
+      "gif_number": 242,
+      "gif_path": "output/animation_243.gif",
+      "mp4_path": "output/animation_243.mp4",
+      "icon_names": [
+        "bone fracture",
+        "x-ray",
+        "orthopedics"
+      ],
+      "template": 2,
+      "posted_at": "2026-12-05T23:17:33.394871"
     }
   ],
-  "posts_count": 241
+  "posts_count": 242
 }
