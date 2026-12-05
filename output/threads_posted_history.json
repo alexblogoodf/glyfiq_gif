@@ -4087,7 +4087,20 @@
       "template": 3,
       "threads_post_id": "17987946737898252",
       "posted_at": "2026-12-04T23:22:24.067293"
+    },
+    {
+      "gif_number": 299,
+      "gif_path": "output/animation_322.gif",
+      "mp4_path": "output/animation_322.mp4",
+      "icon_names": [
+        "oxygen mask",
+        "new normal",
+        "elderly protection"
+      ],
+      "template": 4,
+      "threads_post_id": "18044361680643898",
+      "posted_at": "2026-12-05T09:22:21.724150"
     }
   ],
-  "posts_count": 298
+  "posts_count": 299
 }
