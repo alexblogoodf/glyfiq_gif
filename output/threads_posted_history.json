@@ -4100,7 +4100,20 @@
       "template": 4,
       "threads_post_id": "18044361680643898",
       "posted_at": "2026-12-05T09:22:21.724150"
+    },
+    {
+      "gif_number": 300,
+      "gif_path": "output/animation_323.gif",
+      "mp4_path": "output/animation_323.mp4",
+      "icon_names": [
+        "new normal",
+        "elderly protection",
+        "face shield"
+      ],
+      "template": 5,
+      "threads_post_id": "18117392168626187",
+      "posted_at": "2026-12-05T19:22:24.017038"
     }
   ],
-  "posts_count": 299
+  "posts_count": 300
 }
