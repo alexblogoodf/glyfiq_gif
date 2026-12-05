@@ -7903,6 +7903,22 @@
       "gif_path": "output/animation_518.gif",
       "created_at": "2026-12-04T23:16:05.677650",
       "frame_count": 3
+    },
+    {
+      "gif_number": 495,
+      "icon_ids": [
+        519,
+        520,
+        521
+      ],
+      "icon_names": [
+        "smart sleep mask",
+        "sewage treatment",
+        "water filtration"
+      ],
+      "gif_path": "output/animation_519.gif",
+      "created_at": "2026-12-05T05:16:27.632034",
+      "frame_count": 3
     }
   ]
 }
