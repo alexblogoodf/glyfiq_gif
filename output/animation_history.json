@@ -7919,6 +7919,22 @@
       "gif_path": "output/animation_519.gif",
       "created_at": "2026-12-05T05:16:27.632034",
       "frame_count": 3
+    },
+    {
+      "gif_number": 496,
+      "icon_ids": [
+        520,
+        521,
+        522
+      ],
+      "icon_names": [
+        "sewage treatment",
+        "water filtration",
+        "treatment facilities"
+      ],
+      "gif_path": "output/animation_520.gif",
+      "created_at": "2026-12-05T11:16:00.670845",
+      "frame_count": 3
     }
   ]
 }
