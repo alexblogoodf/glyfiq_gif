@@ -3184,7 +3184,20 @@
       "template": 5,
       "facebook_video_id": "1504806864853922",
       "posted_at": "2026-12-05T22:03:32.177533"
+    },
+    {
+      "gif_number": 246,
+      "gif_path": "output/animation_249.gif",
+      "mp4_path": "output/animation_249.mp4",
+      "icon_names": [
+        "ultrasound",
+        "ribbon",
+        "diagnostics and stethoscope"
+      ],
+      "template": 1,
+      "facebook_video_id": "1547950410719914",
+      "posted_at": "2026-12-05T23:03:30.384766"
     }
   ],
-  "posts_count": 245
+  "posts_count": 246
 }
