@@ -2879,7 +2879,19 @@
       ],
       "template": 5,
       "posted_at": "2026-12-04T23:17:34.633229"
+    },
+    {
+      "gif_number": 241,
+      "gif_path": "output/animation_242.gif",
+      "mp4_path": "output/animation_242.mp4",
+      "icon_names": [
+        "vertebrae of the spine",
+        "bone fracture",
+        "x-ray"
+      ],
+      "template": 1,
+      "posted_at": "2026-12-05T22:17:42.617012"
     }
   ],
-  "posts_count": 240
+  "posts_count": 241
 }
