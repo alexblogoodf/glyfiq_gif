@@ -4113,7 +4113,20 @@
       "template": 5,
       "threads_post_id": "18117392168626187",
       "posted_at": "2026-12-05T19:22:24.017038"
+    },
+    {
+      "gif_number": 301,
+      "gif_path": "output/animation_324.gif",
+      "mp4_path": "output/animation_324.mp4",
+      "icon_names": [
+        "elderly protection",
+        "face shield",
+        "face shield & mask"
+      ],
+      "template": 1,
+      "threads_post_id": "17899015194427146",
+      "posted_at": "2026-12-05T23:22:29.699948"
     }
   ],
-  "posts_count": 300
+  "posts_count": 301
 }
