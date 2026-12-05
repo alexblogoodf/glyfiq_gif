@@ -7951,6 +7951,22 @@
       "gif_path": "output/animation_521.gif",
       "created_at": "2026-12-05T17:16:11.259258",
       "frame_count": 3
+    },
+    {
+      "gif_number": 498,
+      "icon_ids": [
+        522,
+        523,
+        524
+      ],
+      "icon_names": [
+        "treatment facilities",
+        "wastewater",
+        "ocean pollution"
+      ],
+      "gif_path": "output/animation_522.gif",
+      "created_at": "2026-12-05T23:16:14.470055",
+      "frame_count": 3
     }
   ]
 }
