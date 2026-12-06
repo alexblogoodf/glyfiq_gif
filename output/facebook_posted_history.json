@@ -3197,7 +3197,20 @@
       "template": 1,
       "facebook_video_id": "1547950410719914",
       "posted_at": "2026-12-05T23:03:30.384766"
+    },
+    {
+      "gif_number": 247,
+      "gif_path": "output/animation_254.gif",
+      "mp4_path": "output/animation_254.mp4",
+      "icon_names": [
+        "ribbon",
+        "diagnostics and stethoscope",
+        "medical tests"
+      ],
+      "template": 2,
+      "facebook_video_id": "1015274574986558",
+      "posted_at": "2026-12-06T22:03:30.600783"
     }
   ],
-  "posts_count": 246
+  "posts_count": 247
 }
