@@ -8015,6 +8015,22 @@
       "gif_path": "output/animation_525.gif",
       "created_at": "2026-12-06T17:16:20.706168",
       "frame_count": 3
+    },
+    {
+      "gif_number": 502,
+      "icon_ids": [
+        526,
+        527,
+        528
+      ],
+      "icon_names": [
+        "bottled water",
+        "water pollution",
+        "purified water"
+      ],
+      "gif_path": "output/animation_526.gif",
+      "created_at": "2026-12-06T23:16:04.786087",
+      "frame_count": 3
     }
   ]
 }
