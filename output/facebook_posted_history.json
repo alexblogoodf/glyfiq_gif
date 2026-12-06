@@ -3210,7 +3210,20 @@
       "template": 2,
       "facebook_video_id": "1015274574986558",
       "posted_at": "2026-12-06T22:03:30.600783"
+    },
+    {
+      "gif_number": 248,
+      "gif_path": "output/animation_255.gif",
+      "mp4_path": "output/animation_255.mp4",
+      "icon_names": [
+        "diagnostics and stethoscope",
+        "medical tests",
+        "low energy person"
+      ],
+      "template": 3,
+      "facebook_video_id": "1857086802273485",
+      "posted_at": "2026-12-06T23:03:36.602475"
     }
   ],
-  "posts_count": 247
+  "posts_count": 248
 }
