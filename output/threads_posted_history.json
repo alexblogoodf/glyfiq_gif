@@ -4139,7 +4139,20 @@
       "template": 2,
       "threads_post_id": "18151613644564885",
       "posted_at": "2026-12-06T09:22:22.145896"
+    },
+    {
+      "gif_number": 303,
+      "gif_path": "output/animation_326.gif",
+      "mp4_path": "output/animation_326.mp4",
+      "icon_names": [
+        "face shield & mask",
+        "safe delivery",
+        "work from home"
+      ],
+      "template": 3,
+      "threads_post_id": "18157176058543040",
+      "posted_at": "2026-12-06T19:22:22.353520"
     }
   ],
-  "posts_count": 302
+  "posts_count": 303
 }
