@@ -8031,6 +8031,22 @@
       "gif_path": "output/animation_526.gif",
       "created_at": "2026-12-06T23:16:04.786087",
       "frame_count": 3
+    },
+    {
+      "gif_number": 503,
+      "icon_ids": [
+        527,
+        528,
+        529
+      ],
+      "icon_names": [
+        "water pollution",
+        "purified water",
+        "clean water act"
+      ],
+      "gif_path": "output/animation_527.gif",
+      "created_at": "2026-12-07T05:16:06.166148",
+      "frame_count": 3
     }
   ]
 }
