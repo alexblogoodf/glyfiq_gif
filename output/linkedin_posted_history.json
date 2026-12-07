@@ -2939,7 +2939,19 @@
       ],
       "template": 5,
       "posted_at": "2026-12-07T22:17:35.001235"
+    },
+    {
+      "gif_number": 246,
+      "gif_path": "output/animation_249.gif",
+      "mp4_path": "output/animation_249.mp4",
+      "icon_names": [
+        "ultrasound",
+        "ribbon",
+        "diagnostics and stethoscope"
+      ],
+      "template": 1,
+      "posted_at": "2026-12-07T23:17:38.264030"
     }
   ],
-  "posts_count": 245
+  "posts_count": 246
 }
