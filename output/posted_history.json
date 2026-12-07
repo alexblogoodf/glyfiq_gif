@@ -2848,7 +2848,18 @@
       ],
       "template": 4,
       "posted_at": "2026-12-06T23:05:37.488563"
+    },
+    {
+      "gif_number": 260,
+      "gif_path": "output/animation_272.gif",
+      "icon_names": [
+        "disconnected puzzle",
+        "neurosis",
+        "despair"
+      ],
+      "template": 5,
+      "posted_at": "2026-12-07T13:05:39.358969"
     }
   ],
-  "posts_count": 259
+  "posts_count": 260
 }
