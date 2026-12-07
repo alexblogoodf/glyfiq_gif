@@ -4178,7 +4178,20 @@
       "template": 5,
       "threads_post_id": "18123158836788565",
       "posted_at": "2026-12-07T09:22:43.169910"
+    },
+    {
+      "gif_number": 306,
+      "gif_path": "output/animation_329.gif",
+      "mp4_path": "output/animation_329.mp4",
+      "icon_names": [
+        "thermal scaner F",
+        "testing menu",
+        "laboratory"
+      ],
+      "template": 1,
+      "threads_post_id": "18138692252501270",
+      "posted_at": "2026-12-07T23:22:24.989250"
     }
   ],
-  "posts_count": 305
+  "posts_count": 306
 }
