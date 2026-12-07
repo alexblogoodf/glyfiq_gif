@@ -3301,7 +3301,20 @@
       "template": 4,
       "buffer_post_id": "6b15ed7ee64ea5ccb4efedcf",
       "posted_at": "2026-12-06T23:20:36.934915"
+    },
+    {
+      "gif_number": 255,
+      "gif_path": "output/animation_267.gif",
+      "mp4_path": "output/animation_267.mp4",
+      "icon_names": [
+        "negative report",
+        "positive",
+        "negative"
+      ],
+      "template": 5,
+      "buffer_post_id": "6b173efea26ceab95d875503",
+      "posted_at": "2026-12-07T23:20:36.947929"
     }
   ],
-  "posts_count": 254
+  "posts_count": 255
 }
