@@ -3236,7 +3236,20 @@
       "template": 4,
       "facebook_video_id": "1857151128664426",
       "posted_at": "2026-12-07T22:03:31.761663"
+    },
+    {
+      "gif_number": 250,
+      "gif_path": "output/animation_262.gif",
+      "mp4_path": "output/animation_262.mp4",
+      "icon_names": [
+        "low energy person",
+        "working fatigue",
+        "wound down person"
+      ],
+      "template": 5,
+      "facebook_video_id": "2589777628167850",
+      "posted_at": "2026-12-07T23:03:34.808266"
     }
   ],
-  "posts_count": 249
+  "posts_count": 250
 }
