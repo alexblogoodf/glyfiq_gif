@@ -8047,6 +8047,22 @@
       "gif_path": "output/animation_527.gif",
       "created_at": "2026-12-07T05:16:06.166148",
       "frame_count": 3
+    },
+    {
+      "gif_number": 504,
+      "icon_ids": [
+        528,
+        529,
+        530
+      ],
+      "icon_names": [
+        "purified water",
+        "clean water act",
+        "water suitable for drinking"
+      ],
+      "gif_path": "output/animation_528.gif",
+      "created_at": "2026-12-07T11:16:02.497674",
+      "frame_count": 3
     }
   ]
 }
