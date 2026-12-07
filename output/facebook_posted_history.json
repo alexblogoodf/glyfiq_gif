@@ -3223,7 +3223,20 @@
       "template": 3,
       "facebook_video_id": "1857086802273485",
       "posted_at": "2026-12-06T23:03:36.602475"
+    },
+    {
+      "gif_number": 249,
+      "gif_path": "output/animation_256.gif",
+      "mp4_path": "output/animation_256.mp4",
+      "icon_names": [
+        "medical tests",
+        "low energy person",
+        "working fatigue"
+      ],
+      "template": 4,
+      "facebook_video_id": "1857151128664426",
+      "posted_at": "2026-12-07T22:03:31.761663"
     }
   ],
-  "posts_count": 248
+  "posts_count": 249
 }
