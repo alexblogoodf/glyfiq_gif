@@ -2881,7 +2881,18 @@
       ],
       "template": 2,
       "posted_at": "2026-12-08T13:05:42.335848"
+    },
+    {
+      "gif_number": 263,
+      "gif_path": "output/animation_286.gif",
+      "icon_names": [
+        "panic attack",
+        "stress at work",
+        "rejected briefcase"
+      ],
+      "template": 3,
+      "posted_at": "2026-12-08T23:05:43.017032"
     }
   ],
-  "posts_count": 262
+  "posts_count": 263
 }
