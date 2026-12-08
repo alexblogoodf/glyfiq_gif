@@ -1115,7 +1115,19 @@
       "template": 3,
       "title": "Pipette, Doctor & microscope & Centrifuge — Healthcare UI Icons",
       "posted_at": "2026-12-06T20:16:45.382480"
+    },
+    {
+      "gif_number": 94,
+      "gif_path": "output/animation_94.gif",
+      "icon_names": [
+        "doctor & microscope",
+        "centrifuge",
+        "test tubes"
+      ],
+      "template": 4,
+      "title": "Doctor & microscope, Centrifuge & Test tubes — Part of 6,000+ Medical Icons",
+      "posted_at": "2026-12-08T01:45:14.841431"
     }
   ],
-  "posts_count": 93
+  "posts_count": 94
 }
