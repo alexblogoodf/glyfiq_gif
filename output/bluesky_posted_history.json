@@ -1792,7 +1792,18 @@
       ],
       "template": 3,
       "posted_at": "2026-12-08T11:19:38.689511"
+    },
+    {
+      "gif_number": 164,
+      "gif_path": "output/animation_164.gif",
+      "icon_names": [
+        "dental treatment",
+        "orthodontics",
+        "extraction"
+      ],
+      "template": 4,
+      "posted_at": "2026-12-08T17:19:36.911546"
     }
   ],
-  "posts_count": 163
+  "posts_count": 164
 }
