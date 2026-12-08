@@ -2951,7 +2951,19 @@
       ],
       "template": 1,
       "posted_at": "2026-12-07T23:17:38.264030"
+    },
+    {
+      "gif_number": 247,
+      "gif_path": "output/animation_254.gif",
+      "mp4_path": "output/animation_254.mp4",
+      "icon_names": [
+        "ribbon",
+        "diagnostics and stethoscope",
+        "medical tests"
+      ],
+      "template": 2,
+      "posted_at": "2026-12-08T22:17:34.733845"
     }
   ],
-  "posts_count": 246
+  "posts_count": 247
 }
