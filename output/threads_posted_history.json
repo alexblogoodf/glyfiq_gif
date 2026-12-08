@@ -4191,7 +4191,20 @@
       "template": 1,
       "threads_post_id": "18138692252501270",
       "posted_at": "2026-12-07T23:22:24.989250"
+    },
+    {
+      "gif_number": 307,
+      "gif_path": "output/animation_330.gif",
+      "mp4_path": "output/animation_330.mp4",
+      "icon_names": [
+        "testing menu",
+        "laboratory",
+        "lab worker female"
+      ],
+      "template": 2,
+      "threads_post_id": "18138071020769182",
+      "posted_at": "2026-12-08T09:22:22.732724"
     }
   ],
-  "posts_count": 306
+  "posts_count": 307
 }
