@@ -1803,7 +1803,18 @@
       ],
       "template": 4,
       "posted_at": "2026-12-08T17:19:36.911546"
+    },
+    {
+      "gif_number": 165,
+      "gif_path": "output/animation_165.gif",
+      "icon_names": [
+        "orthodontics",
+        "extraction",
+        "veneers"
+      ],
+      "template": 5,
+      "posted_at": "2026-12-08T23:19:35.441573"
     }
   ],
-  "posts_count": 164
+  "posts_count": 165
 }
