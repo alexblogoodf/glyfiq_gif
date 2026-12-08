@@ -3262,7 +3262,20 @@
       "template": 1,
       "facebook_video_id": "1713668623481814",
       "posted_at": "2026-12-08T22:03:31.592211"
+    },
+    {
+      "gif_number": 252,
+      "gif_path": "output/animation_264.gif",
+      "mp4_path": "output/animation_264.mp4",
+      "icon_names": [
+        "wound down person",
+        "tired person sitting",
+        "positive report"
+      ],
+      "template": 2,
+      "facebook_video_id": "1014328871225158",
+      "posted_at": "2026-12-08T23:03:29.273274"
     }
   ],
-  "posts_count": 251
+  "posts_count": 252
 }
