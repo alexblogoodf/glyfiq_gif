@@ -4217,7 +4217,20 @@
       "template": 3,
       "threads_post_id": "18225798742349103",
       "posted_at": "2026-12-08T19:22:23.167678"
+    },
+    {
+      "gif_number": 309,
+      "gif_path": "output/animation_332.gif",
+      "mp4_path": "output/animation_332.mp4",
+      "icon_names": [
+        "lab worker female",
+        "lab worker male",
+        "testing billing"
+      ],
+      "template": 4,
+      "threads_post_id": "18181595335451724",
+      "posted_at": "2026-12-08T23:22:20.518002"
     }
   ],
-  "posts_count": 308
+  "posts_count": 309
 }
