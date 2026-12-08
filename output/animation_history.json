@@ -8143,6 +8143,22 @@
       "gif_path": "output/animation_533.gif",
       "created_at": "2026-12-08T17:16:20.286152",
       "frame_count": 3
+    },
+    {
+      "gif_number": 510,
+      "icon_ids": [
+        534,
+        535,
+        536
+      ],
+      "icon_names": [
+        "tap water",
+        "water dispenser",
+        "hard water"
+      ],
+      "gif_path": "output/animation_534.gif",
+      "created_at": "2026-12-08T23:16:07.744972",
+      "frame_count": 3
     }
   ]
 }
