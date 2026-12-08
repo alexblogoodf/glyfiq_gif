@@ -8095,6 +8095,22 @@
       "gif_path": "output/animation_530.gif",
       "created_at": "2026-12-07T23:16:11.070135",
       "frame_count": 3
+    },
+    {
+      "gif_number": 507,
+      "icon_ids": [
+        531,
+        532,
+        533
+      ],
+      "icon_names": [
+        "contaminated water",
+        "clean water",
+        "bacteria"
+      ],
+      "gif_path": "output/animation_531.gif",
+      "created_at": "2026-12-08T05:16:04.997772",
+      "frame_count": 3
     }
   ]
 }
