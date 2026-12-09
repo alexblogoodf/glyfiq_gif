@@ -1814,7 +1814,18 @@
       ],
       "template": 5,
       "posted_at": "2026-12-08T23:19:35.441573"
+    },
+    {
+      "gif_number": 166,
+      "gif_path": "output/animation_166.gif",
+      "icon_names": [
+        "extraction",
+        "veneers",
+        "dental hygiene"
+      ],
+      "template": 1,
+      "posted_at": "2026-12-09T05:19:32.053544"
     }
   ],
-  "posts_count": 165
+  "posts_count": 166
 }
