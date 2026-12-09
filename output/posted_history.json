@@ -2903,7 +2903,18 @@
       ],
       "template": 4,
       "posted_at": "2026-12-09T13:05:38.734091"
+    },
+    {
+      "gif_number": 265,
+      "gif_path": "output/animation_288.gif",
+      "icon_names": [
+        "rejected briefcase",
+        "accepted briefcase",
+        "tired sitting pose"
+      ],
+      "template": 5,
+      "posted_at": "2026-12-09T23:05:36.985639"
     }
   ],
-  "posts_count": 264
+  "posts_count": 265
 }
