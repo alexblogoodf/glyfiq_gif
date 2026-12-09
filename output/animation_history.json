@@ -8159,6 +8159,22 @@
       "gif_path": "output/animation_534.gif",
       "created_at": "2026-12-08T23:16:07.744972",
       "frame_count": 3
+    },
+    {
+      "gif_number": 511,
+      "icon_ids": [
+        535,
+        536,
+        537
+      ],
+      "icon_names": [
+        "water dispenser",
+        "hard water",
+        "chlorinated water"
+      ],
+      "gif_path": "output/animation_535.gif",
+      "created_at": "2026-12-09T05:16:10.141944",
+      "frame_count": 3
     }
   ]
 }
