@@ -8207,6 +8207,22 @@
       "gif_path": "output/animation_537.gif",
       "created_at": "2026-12-09T17:16:09.658519",
       "frame_count": 3
+    },
+    {
+      "gif_number": 514,
+      "icon_ids": [
+        538,
+        539,
+        540
+      ],
+      "icon_names": [
+        "water treatment",
+        "ultraviolet cleaning",
+        "virus"
+      ],
+      "gif_path": "output/animation_538.gif",
+      "created_at": "2026-12-09T23:16:03.819271",
+      "frame_count": 3
     }
   ]
 }
