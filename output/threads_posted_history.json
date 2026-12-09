@@ -4256,7 +4256,20 @@
       "template": 1,
       "threads_post_id": "18114193304189842",
       "posted_at": "2026-12-09T19:22:20.044076"
+    },
+    {
+      "gif_number": 312,
+      "gif_path": "output/animation_335.gif",
+      "mp4_path": "output/animation_335.mp4",
+      "icon_names": [
+        "proforma",
+        "license certification",
+        "validation training"
+      ],
+      "template": 2,
+      "threads_post_id": "18347469232260676",
+      "posted_at": "2026-12-09T23:22:24.540293"
     }
   ],
-  "posts_count": 311
+  "posts_count": 312
 }
