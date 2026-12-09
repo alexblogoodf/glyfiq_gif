@@ -3275,7 +3275,20 @@
       "template": 2,
       "facebook_video_id": "1014328871225158",
       "posted_at": "2026-12-08T23:03:29.273274"
+    },
+    {
+      "gif_number": 253,
+      "gif_path": "output/animation_265.gif",
+      "mp4_path": "output/animation_265.mp4",
+      "icon_names": [
+        "tired person sitting",
+        "positive report",
+        "negative report"
+      ],
+      "template": 3,
+      "facebook_video_id": "2063765290953502",
+      "posted_at": "2026-12-09T22:03:29.824601"
     }
   ],
-  "posts_count": 252
+  "posts_count": 253
 }
