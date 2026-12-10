@@ -3314,7 +3314,20 @@
       "template": 5,
       "facebook_video_id": "1684296290064473",
       "posted_at": "2026-12-10T22:03:27.247765"
+    },
+    {
+      "gif_number": 256,
+      "gif_path": "output/animation_268.gif",
+      "mp4_path": "output/animation_268.mp4",
+      "icon_names": [
+        "positive",
+        "negative",
+        "energized head"
+      ],
+      "template": 1,
+      "facebook_video_id": "2158625514784216",
+      "posted_at": "2026-12-10T23:03:32.118767"
     }
   ],
-  "posts_count": 255
+  "posts_count": 256
 }
