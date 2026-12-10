@@ -1858,7 +1858,18 @@
       ],
       "template": 4,
       "posted_at": "2026-12-09T23:19:32.601854"
+    },
+    {
+      "gif_number": 170,
+      "gif_path": "output/animation_170.gif",
+      "icon_names": [
+        "dental bridge",
+        "dental implant",
+        "braces"
+      ],
+      "template": 5,
+      "posted_at": "2026-12-10T05:19:33.060353"
     }
   ],
-  "posts_count": 169
+  "posts_count": 170
 }
