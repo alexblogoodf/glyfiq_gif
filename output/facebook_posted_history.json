@@ -3301,7 +3301,20 @@
       "template": 4,
       "facebook_video_id": "3602198399953439",
       "posted_at": "2026-12-09T23:03:33.969828"
+    },
+    {
+      "gif_number": 255,
+      "gif_path": "output/animation_267.gif",
+      "mp4_path": "output/animation_267.mp4",
+      "icon_names": [
+        "negative report",
+        "positive",
+        "negative"
+      ],
+      "template": 5,
+      "facebook_video_id": "1684296290064473",
+      "posted_at": "2026-12-10T22:03:27.247765"
     }
   ],
-  "posts_count": 254
+  "posts_count": 255
 }
