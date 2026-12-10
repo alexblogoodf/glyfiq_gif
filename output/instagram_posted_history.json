@@ -3366,7 +3366,20 @@
       "template": 4,
       "buffer_post_id": "6b19e1f998a36609c6ca4db2",
       "posted_at": "2026-12-09T23:20:31.771656"
+    },
+    {
+      "gif_number": 260,
+      "gif_path": "output/animation_272.gif",
+      "mp4_path": "output/animation_272.mp4",
+      "icon_names": [
+        "disconnected puzzle",
+        "neurosis",
+        "despair"
+      ],
+      "template": 5,
+      "buffer_post_id": "6b1afb393f77662f0dfc5d82",
+      "posted_at": "2026-12-10T19:20:31.927200"
     }
   ],
-  "posts_count": 259
+  "posts_count": 260
 }
