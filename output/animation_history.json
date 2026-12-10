@@ -8255,6 +8255,22 @@
       "gif_path": "output/animation_540.gif",
       "created_at": "2026-12-10T11:15:55.339047",
       "frame_count": 3
+    },
+    {
+      "gif_number": 517,
+      "icon_ids": [
+        541,
+        542,
+        543
+      ],
+      "icon_names": [
+        "airborne disease",
+        "conjunctivitis",
+        "lymph nodes"
+      ],
+      "gif_path": "output/animation_541.gif",
+      "created_at": "2026-12-10T17:17:49.261663",
+      "frame_count": 3
     }
   ]
 }
