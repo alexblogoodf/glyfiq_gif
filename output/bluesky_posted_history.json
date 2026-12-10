@@ -1869,7 +1869,18 @@
       ],
       "template": 5,
       "posted_at": "2026-12-10T05:19:33.060353"
+    },
+    {
+      "gif_number": 171,
+      "gif_path": "output/animation_171.gif",
+      "icon_names": [
+        "dental implant",
+        "braces",
+        "dental calculus"
+      ],
+      "template": 1,
+      "posted_at": "2026-12-10T11:19:41.290088"
     }
   ],
-  "posts_count": 170
+  "posts_count": 171
 }
