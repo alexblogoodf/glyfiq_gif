@@ -2925,7 +2925,18 @@
       ],
       "template": 1,
       "posted_at": "2026-12-10T13:05:38.480600"
+    },
+    {
+      "gif_number": 267,
+      "gif_path": "output/animation_290.gif",
+      "icon_names": [
+        "tired sitting pose",
+        "communication off",
+        "depressed person"
+      ],
+      "template": 2,
+      "posted_at": "2026-12-10T23:05:37.047296"
     }
   ],
-  "posts_count": 266
+  "posts_count": 267
 }
