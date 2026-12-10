@@ -8223,6 +8223,22 @@
       "gif_path": "output/animation_538.gif",
       "created_at": "2026-12-09T23:16:03.819271",
       "frame_count": 3
+    },
+    {
+      "gif_number": 515,
+      "icon_ids": [
+        539,
+        540,
+        541
+      ],
+      "icon_names": [
+        "ultraviolet cleaning",
+        "virus",
+        "airborne disease"
+      ],
+      "gif_path": "output/animation_539.gif",
+      "created_at": "2026-12-10T05:16:10.969031",
+      "frame_count": 3
     }
   ]
 }
