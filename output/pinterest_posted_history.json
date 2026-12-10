@@ -1139,7 +1139,19 @@
       "template": 5,
       "title": "Centrifuge, Test tubes & Test tube — Which One Do You Need?",
       "posted_at": "2026-12-08T23:26:06.300167"
+    },
+    {
+      "gif_number": 96,
+      "gif_path": "output/animation_96.gif",
+      "icon_names": [
+        "test tubes",
+        "test tube",
+        "petri germs"
+      ],
+      "template": 1,
+      "title": "Test tubes, Test tube & Petri germs — Medical & Health Icons",
+      "posted_at": "2026-12-10T02:47:25.106864"
     }
   ],
-  "posts_count": 95
+  "posts_count": 96
 }
