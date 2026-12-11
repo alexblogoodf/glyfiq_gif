@@ -3340,7 +3340,20 @@
       "template": 2,
       "facebook_video_id": "1369803555176308",
       "posted_at": "2026-12-11T22:03:35.330534"
+    },
+    {
+      "gif_number": 258,
+      "gif_path": "output/animation_270.gif",
+      "mp4_path": "output/animation_270.mp4",
+      "icon_names": [
+        "energized head",
+        "low energy head",
+        "disconnected puzzle"
+      ],
+      "template": 3,
+      "facebook_video_id": "1159336733124425",
+      "posted_at": "2026-12-11T23:03:25.083432"
     }
   ],
-  "posts_count": 257
+  "posts_count": 258
 }
