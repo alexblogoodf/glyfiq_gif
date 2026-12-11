@@ -1151,7 +1151,19 @@
       "template": 1,
       "title": "Test tubes, Test tube & Petri germs — Medical & Health Icons",
       "posted_at": "2026-12-10T02:47:25.106864"
+    },
+    {
+      "gif_number": 97,
+      "gif_path": "output/animation_97.gif",
+      "icon_names": [
+        "test tube",
+        "petri germs",
+        "computer research"
+      ],
+      "template": 2,
+      "title": "Test tube, Petri germs & Computer research — Glyfiq Figma & Framer Plugin",
+      "posted_at": "2026-12-11T05:42:16.567782"
     }
   ],
-  "posts_count": 96
+  "posts_count": 97
 }
