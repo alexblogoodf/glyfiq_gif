@@ -8303,6 +8303,22 @@
       "gif_path": "output/animation_543.gif",
       "created_at": "2026-12-11T05:16:08.485382",
       "frame_count": 3
+    },
+    {
+      "gif_number": 520,
+      "icon_ids": [
+        544,
+        545,
+        546
+      ],
+      "icon_names": [
+        "fatigue",
+        "fever",
+        "headache"
+      ],
+      "gif_path": "output/animation_544.gif",
+      "created_at": "2026-12-11T11:15:59.172429",
+      "frame_count": 3
     }
   ]
 }
