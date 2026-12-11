@@ -3327,7 +3327,20 @@
       "template": 1,
       "facebook_video_id": "2158625514784216",
       "posted_at": "2026-12-10T23:03:32.118767"
+    },
+    {
+      "gif_number": 257,
+      "gif_path": "output/animation_269.gif",
+      "mp4_path": "output/animation_269.mp4",
+      "icon_names": [
+        "negative",
+        "energized head",
+        "low energy head"
+      ],
+      "template": 2,
+      "facebook_video_id": "1369803555176308",
+      "posted_at": "2026-12-11T22:03:35.330534"
     }
   ],
-  "posts_count": 256
+  "posts_count": 257
 }
