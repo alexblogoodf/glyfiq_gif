@@ -1924,7 +1924,18 @@
       ],
       "template": 5,
       "posted_at": "2026-12-11T11:19:35.774061"
+    },
+    {
+      "gif_number": 176,
+      "gif_path": "output/animation_176.gif",
+      "icon_names": [
+        "preventive dentistry",
+        "ultrasonic cleaning",
+        "blood test"
+      ],
+      "template": 1,
+      "posted_at": "2026-12-11T17:19:32.751908"
     }
   ],
-  "posts_count": 175
+  "posts_count": 176
 }
