@@ -8335,6 +8335,22 @@
       "gif_path": "output/animation_545.gif",
       "created_at": "2026-12-11T17:16:01.431831",
       "frame_count": 3
+    },
+    {
+      "gif_number": 522,
+      "icon_ids": [
+        546,
+        547,
+        548
+      ],
+      "icon_names": [
+        "headache",
+        "loss of appetite",
+        "rhinorrhea"
+      ],
+      "gif_path": "output/animation_546.gif",
+      "created_at": "2026-12-11T23:15:51.866323",
+      "frame_count": 3
     }
   ]
 }
