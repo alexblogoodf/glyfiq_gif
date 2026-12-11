@@ -4308,7 +4308,20 @@
       "template": 5,
       "threads_post_id": "17961277899313771",
       "posted_at": "2026-12-10T23:22:18.015292"
+    },
+    {
+      "gif_number": 316,
+      "gif_path": "output/animation_339.gif",
+      "mp4_path": "output/animation_339.mp4",
+      "icon_names": [
+        "turn key",
+        "helix",
+        "physician"
+      ],
+      "template": 1,
+      "threads_post_id": "18106615043055000",
+      "posted_at": "2026-12-11T09:22:16.233941"
     }
   ],
-  "posts_count": 315
+  "posts_count": 316
 }
