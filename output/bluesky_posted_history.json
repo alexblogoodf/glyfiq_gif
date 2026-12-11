@@ -1913,7 +1913,18 @@
       ],
       "template": 4,
       "posted_at": "2026-12-11T05:19:35.173984"
+    },
+    {
+      "gif_number": 175,
+      "gif_path": "output/animation_175.gif",
+      "icon_names": [
+        "floss",
+        "preventive dentistry",
+        "ultrasonic cleaning"
+      ],
+      "template": 5,
+      "posted_at": "2026-12-11T11:19:35.774061"
     }
   ],
-  "posts_count": 174
+  "posts_count": 175
 }
