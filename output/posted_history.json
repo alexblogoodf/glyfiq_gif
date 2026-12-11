@@ -2936,7 +2936,18 @@
       ],
       "template": 2,
       "posted_at": "2026-12-10T23:05:37.047296"
+    },
+    {
+      "gif_number": 268,
+      "gif_path": "output/animation_291.gif",
+      "icon_names": [
+        "communication off",
+        "depressed person",
+        "slight fatigue"
+      ],
+      "template": 3,
+      "posted_at": "2026-12-11T13:05:37.533889"
     }
   ],
-  "posts_count": 267
+  "posts_count": 268
 }
