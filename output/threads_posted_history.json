@@ -4321,7 +4321,20 @@
       "template": 1,
       "threads_post_id": "18106615043055000",
       "posted_at": "2026-12-11T09:22:16.233941"
+    },
+    {
+      "gif_number": 317,
+      "gif_path": "output/animation_340.gif",
+      "mp4_path": "output/animation_340.mp4",
+      "icon_names": [
+        "helix",
+        "physician",
+        "operations"
+      ],
+      "template": 2,
+      "threads_post_id": "17961745707337113",
+      "posted_at": "2026-12-11T19:22:21.296893"
     }
   ],
-  "posts_count": 316
+  "posts_count": 317
 }
