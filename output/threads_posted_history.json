@@ -4334,7 +4334,20 @@
       "template": 2,
       "threads_post_id": "17961745707337113",
       "posted_at": "2026-12-11T19:22:21.296893"
+    },
+    {
+      "gif_number": 318,
+      "gif_path": "output/animation_341.gif",
+      "mp4_path": "output/animation_341.mp4",
+      "icon_names": [
+        "physician",
+        "operations",
+        "successful search"
+      ],
+      "template": 3,
+      "threads_post_id": "17915889867669720",
+      "posted_at": "2026-12-11T23:22:19.942517"
     }
   ],
-  "posts_count": 317
+  "posts_count": 318
 }
