@@ -3405,7 +3405,20 @@
       "template": 2,
       "buffer_post_id": "6b1c4cbba005c256b60b03da",
       "posted_at": "2026-12-11T19:20:33.257112"
+    },
+    {
+      "gif_number": 263,
+      "gif_path": "output/animation_286.gif",
+      "mp4_path": "output/animation_286.mp4",
+      "icon_names": [
+        "panic attack",
+        "stress at work",
+        "rejected briefcase"
+      ],
+      "template": 3,
+      "buffer_post_id": "6b1c84ffe4127730e12c840e",
+      "posted_at": "2026-12-11T23:20:37.586368"
     }
   ],
-  "posts_count": 262
+  "posts_count": 263
 }
