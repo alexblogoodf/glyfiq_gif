@@ -8367,6 +8367,22 @@
       "gif_path": "output/animation_547.gif",
       "created_at": "2026-12-12T05:16:17.019434",
       "frame_count": 3
+    },
+    {
+      "gif_number": 524,
+      "icon_ids": [
+        548,
+        549,
+        550
+      ],
+      "icon_names": [
+        "rhinorrhea",
+        "granular pharyngitis",
+        "moist cough"
+      ],
+      "gif_path": "output/animation_548.gif",
+      "created_at": "2026-12-12T11:15:56.980199",
+      "frame_count": 3
     }
   ]
 }
