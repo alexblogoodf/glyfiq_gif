@@ -8399,6 +8399,22 @@
       "gif_path": "output/animation_549.gif",
       "created_at": "2026-12-12T17:16:00.214862",
       "frame_count": 3
+    },
+    {
+      "gif_number": 526,
+      "icon_ids": [
+        550,
+        551,
+        552
+      ],
+      "icon_names": [
+        "moist cough",
+        "diarrhea",
+        "bed rest"
+      ],
+      "gif_path": "output/animation_550.gif",
+      "created_at": "2026-12-12T23:15:58.453616",
+      "frame_count": 3
     }
   ]
 }
