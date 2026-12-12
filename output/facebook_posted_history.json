@@ -3366,7 +3366,20 @@
       "template": 4,
       "facebook_video_id": "1908262757152968",
       "posted_at": "2026-12-12T22:03:27.910827"
+    },
+    {
+      "gif_number": 260,
+      "gif_path": "output/animation_272.gif",
+      "mp4_path": "output/animation_272.mp4",
+      "icon_names": [
+        "disconnected puzzle",
+        "neurosis",
+        "despair"
+      ],
+      "template": 5,
+      "facebook_video_id": "1155620803939074",
+      "posted_at": "2026-12-12T23:03:28.832142"
     }
   ],
-  "posts_count": 259
+  "posts_count": 260
 }
