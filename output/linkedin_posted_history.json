@@ -3047,7 +3047,19 @@
       ],
       "template": 4,
       "posted_at": "2026-12-11T23:17:34.553116"
+    },
+    {
+      "gif_number": 255,
+      "gif_path": "output/animation_267.gif",
+      "mp4_path": "output/animation_267.mp4",
+      "icon_names": [
+        "negative report",
+        "positive",
+        "negative"
+      ],
+      "template": 5,
+      "posted_at": "2026-12-12T22:17:33.272003"
     }
   ],
-  "posts_count": 254
+  "posts_count": 255
 }
