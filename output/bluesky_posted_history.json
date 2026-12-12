@@ -1968,7 +1968,18 @@
       ],
       "template": 4,
       "posted_at": "2026-12-12T11:19:31.890388"
+    },
+    {
+      "gif_number": 180,
+      "gif_path": "output/animation_180.gif",
+      "icon_names": [
+        "good urine test",
+        "bad urine test",
+        "stool test"
+      ],
+      "template": 5,
+      "posted_at": "2026-12-12T17:19:34.480161"
     }
   ],
-  "posts_count": 179
+  "posts_count": 180
 }
