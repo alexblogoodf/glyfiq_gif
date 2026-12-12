@@ -1163,7 +1163,19 @@
       "template": 2,
       "title": "Test tube, Petri germs & Computer research — Glyfiq Figma & Framer Plugin",
       "posted_at": "2026-12-11T05:42:16.567782"
+    },
+    {
+      "gif_number": 98,
+      "gif_path": "output/animation_98.gif",
+      "icon_names": [
+        "petri germs",
+        "computer research",
+        "urinary biofilm"
+      ],
+      "template": 3,
+      "title": "Petri germs, Computer research & Urinary biofilm — Healthcare UI Icons",
+      "posted_at": "2026-12-12T05:41:40.998704"
     }
   ],
-  "posts_count": 97
+  "posts_count": 98
 }
