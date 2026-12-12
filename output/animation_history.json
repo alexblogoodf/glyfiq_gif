@@ -8351,6 +8351,22 @@
       "gif_path": "output/animation_546.gif",
       "created_at": "2026-12-11T23:15:51.866323",
       "frame_count": 3
+    },
+    {
+      "gif_number": 523,
+      "icon_ids": [
+        547,
+        548,
+        549
+      ],
+      "icon_names": [
+        "loss of appetite",
+        "rhinorrhea",
+        "granular pharyngitis"
+      ],
+      "gif_path": "output/animation_547.gif",
+      "created_at": "2026-12-12T05:16:17.019434",
+      "frame_count": 3
     }
   ]
 }
