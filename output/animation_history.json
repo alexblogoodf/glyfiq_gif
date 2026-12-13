@@ -8415,6 +8415,22 @@
       "gif_path": "output/animation_550.gif",
       "created_at": "2026-12-12T23:15:58.453616",
       "frame_count": 3
+    },
+    {
+      "gif_number": 527,
+      "icon_ids": [
+        551,
+        552,
+        553
+      ],
+      "icon_names": [
+        "diarrhea",
+        "bed rest",
+        "eye drops"
+      ],
+      "gif_path": "output/animation_551.gif",
+      "created_at": "2026-12-13T05:18:19.778977",
+      "frame_count": 3
     }
   ]
 }
