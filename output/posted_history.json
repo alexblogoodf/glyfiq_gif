@@ -2980,7 +2980,18 @@
       ],
       "template": 1,
       "posted_at": "2026-12-12T23:05:38.434095"
+    },
+    {
+      "gif_number": 272,
+      "gif_path": "output/animation_295.gif",
+      "icon_names": [
+        "insomnia",
+        "appetite disturbance",
+        "exhausted person"
+      ],
+      "template": 2,
+      "posted_at": "2026-12-13T13:05:35.825625"
     }
   ],
-  "posts_count": 271
+  "posts_count": 272
 }
