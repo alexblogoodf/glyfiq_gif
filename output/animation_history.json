@@ -8431,6 +8431,22 @@
       "gif_path": "output/animation_551.gif",
       "created_at": "2026-12-13T05:18:19.778977",
       "frame_count": 3
+    },
+    {
+      "gif_number": 528,
+      "icon_ids": [
+        552,
+        553,
+        554
+      ],
+      "icon_names": [
+        "bed rest",
+        "eye drops",
+        "surgical mask"
+      ],
+      "gif_path": "output/animation_552.gif",
+      "created_at": "2026-12-13T11:16:01.881424",
+      "frame_count": 3
     }
   ]
 }
