@@ -8463,6 +8463,22 @@
       "gif_path": "output/animation_553.gif",
       "created_at": "2026-12-13T17:15:59.345962",
       "frame_count": 3
+    },
+    {
+      "gif_number": 530,
+      "icon_ids": [
+        554,
+        555,
+        556
+      ],
+      "icon_names": [
+        "surgical mask",
+        "sore throat",
+        "physiotherapy"
+      ],
+      "gif_path": "output/animation_554.gif",
+      "created_at": "2026-12-13T23:16:10.590978",
+      "frame_count": 3
     }
   ]
 }
