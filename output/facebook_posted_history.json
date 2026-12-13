@@ -3379,7 +3379,20 @@
       "template": 5,
       "facebook_video_id": "1155620803939074",
       "posted_at": "2026-12-12T23:03:28.832142"
+    },
+    {
+      "gif_number": 261,
+      "gif_path": "output/animation_273.gif",
+      "mp4_path": "output/animation_273.mp4",
+      "icon_names": [
+        "neurosis",
+        "despair",
+        "panic attack"
+      ],
+      "template": 1,
+      "facebook_video_id": "1750246109855142",
+      "posted_at": "2026-12-13T22:03:26.729819"
     }
   ],
-  "posts_count": 260
+  "posts_count": 261
 }
