@@ -3405,7 +3405,20 @@
       "template": 2,
       "facebook_video_id": "1465694375232844",
       "posted_at": "2026-12-13T23:03:24.676643"
+    },
+    {
+      "gif_number": 263,
+      "gif_path": "output/animation_286.gif",
+      "mp4_path": "output/animation_286.mp4",
+      "icon_names": [
+        "panic attack",
+        "stress at work",
+        "rejected briefcase"
+      ],
+      "template": 3,
+      "facebook_video_id": "1211547801548708",
+      "posted_at": "2026-12-14T22:03:34.622540"
     }
   ],
-  "posts_count": 262
+  "posts_count": 263
 }
