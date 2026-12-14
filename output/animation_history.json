@@ -8511,6 +8511,22 @@
       "gif_path": "output/animation_556.gif",
       "created_at": "2026-12-14T11:15:58.737083",
       "frame_count": 3
+    },
+    {
+      "gif_number": 533,
+      "icon_ids": [
+        557,
+        558,
+        559
+      ],
+      "icon_names": [
+        "pain-free movement",
+        "treatment plan",
+        "avoid surgery"
+      ],
+      "gif_path": "output/animation_557.gif",
+      "created_at": "2026-12-14T17:16:02.509511",
+      "frame_count": 3
     }
   ]
 }
