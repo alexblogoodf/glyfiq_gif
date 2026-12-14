@@ -2067,7 +2067,18 @@
       ],
       "template": 3,
       "posted_at": "2026-12-14T17:19:41.533659"
+    },
+    {
+      "gif_number": 189,
+      "gif_path": "output/animation_189.gif",
+      "icon_names": [
+        "eeg",
+        "roentgen",
+        "ecg"
+      ],
+      "template": 4,
+      "posted_at": "2026-12-14T23:19:34.096827"
     }
   ],
-  "posts_count": 188
+  "posts_count": 189
 }
