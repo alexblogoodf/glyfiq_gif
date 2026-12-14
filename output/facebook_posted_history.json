@@ -3418,7 +3418,20 @@
       "template": 3,
       "facebook_video_id": "1211547801548708",
       "posted_at": "2026-12-14T22:03:34.622540"
+    },
+    {
+      "gif_number": 264,
+      "gif_path": "output/animation_287.gif",
+      "mp4_path": "output/animation_287.mp4",
+      "icon_names": [
+        "stress at work",
+        "rejected briefcase",
+        "accepted briefcase"
+      ],
+      "template": 4,
+      "facebook_video_id": "1621683446652539",
+      "posted_at": "2026-12-14T23:03:28.447900"
     }
   ],
-  "posts_count": 263
+  "posts_count": 264
 }
