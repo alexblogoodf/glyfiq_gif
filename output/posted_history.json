@@ -3013,7 +3013,18 @@
       ],
       "template": 4,
       "posted_at": "2026-12-14T13:05:36.997153"
+    },
+    {
+      "gif_number": 275,
+      "gif_path": "output/animation_298.gif",
+      "icon_names": [
+        "hopeless person",
+        "creative block",
+        "torn sheet"
+      ],
+      "template": 5,
+      "posted_at": "2026-12-14T23:05:32.422651"
     }
   ],
-  "posts_count": 274
+  "posts_count": 275
 }
