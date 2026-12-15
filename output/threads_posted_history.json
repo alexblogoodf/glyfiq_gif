@@ -4360,7 +4360,20 @@
       "template": 4,
       "threads_post_id": "17880264834650312",
       "posted_at": "2026-12-12T09:22:20.070508"
+    },
+    {
+      "gif_number": 320,
+      "gif_path": "output/animation_343.gif",
+      "mp4_path": "output/animation_343.mp4",
+      "icon_names": [
+        "successful search",
+        "unsuccessful search",
+        "successful check up"
+      ],
+      "template": 5,
+      "threads_post_id": "17997665298026777",
+      "posted_at": "2026-12-15T11:45:14.504131"
     }
   ],
-  "posts_count": 319
+  "posts_count": 320
 }
