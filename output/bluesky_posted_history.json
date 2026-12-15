@@ -2078,7 +2078,18 @@
       ],
       "template": 4,
       "posted_at": "2026-12-14T23:19:34.096827"
+    },
+    {
+      "gif_number": 190,
+      "gif_path": "output/animation_190.gif",
+      "icon_names": [
+        "roentgen",
+        "ecg",
+        "gastroscopy"
+      ],
+      "template": 5,
+      "posted_at": "2026-12-15T05:19:37.776086"
     }
   ],
-  "posts_count": 189
+  "posts_count": 190
 }
