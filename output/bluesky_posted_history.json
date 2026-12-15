@@ -2100,7 +2100,18 @@
       ],
       "template": 1,
       "posted_at": "2026-12-15T11:19:41.589730"
+    },
+    {
+      "gif_number": 192,
+      "gif_path": "output/animation_192.gif",
+      "icon_names": [
+        "gastroscopy",
+        "laboratory tests",
+        "lab testing"
+      ],
+      "template": 2,
+      "posted_at": "2026-12-15T17:19:35.374431"
     }
   ],
-  "posts_count": 191
+  "posts_count": 192
 }
