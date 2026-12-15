@@ -4386,7 +4386,20 @@
       "template": 1,
       "threads_post_id": "18118624523134291",
       "posted_at": "2026-12-15T19:22:24.440936"
+    },
+    {
+      "gif_number": 322,
+      "gif_path": "output/animation_345.gif",
+      "mp4_path": "output/animation_345.mp4",
+      "icon_names": [
+        "successful check up",
+        "unsuccessful check up",
+        "couple vaccination"
+      ],
+      "template": 2,
+      "threads_post_id": "18140389072814186",
+      "posted_at": "2026-12-15T23:22:16.651280"
     }
   ],
-  "posts_count": 321
+  "posts_count": 322
 }
