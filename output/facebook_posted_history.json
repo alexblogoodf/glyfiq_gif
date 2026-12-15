@@ -3444,7 +3444,20 @@
       "template": 5,
       "facebook_video_id": "2125613951476849",
       "posted_at": "2026-12-15T22:03:28.837921"
+    },
+    {
+      "gif_number": 266,
+      "gif_path": "output/animation_289.gif",
+      "mp4_path": "output/animation_289.mp4",
+      "icon_names": [
+        "accepted briefcase",
+        "tired sitting pose",
+        "communication off"
+      ],
+      "template": 1,
+      "facebook_video_id": "3264856023711880",
+      "posted_at": "2026-12-15T23:03:26.818536"
     }
   ],
-  "posts_count": 265
+  "posts_count": 266
 }
