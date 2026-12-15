@@ -3131,7 +3131,19 @@
       ],
       "template": 1,
       "posted_at": "2026-12-15T22:17:37.628247"
+    },
+    {
+      "gif_number": 262,
+      "gif_path": "output/animation_285.gif",
+      "mp4_path": "output/animation_285.mp4",
+      "icon_names": [
+        "despair",
+        "panic attack",
+        "stress at work"
+      ],
+      "template": 2,
+      "posted_at": "2026-12-15T23:17:34.645595"
     }
   ],
-  "posts_count": 261
+  "posts_count": 262
 }
