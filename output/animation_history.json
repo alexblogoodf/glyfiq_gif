@@ -8559,6 +8559,22 @@
       "gif_path": "output/animation_559.gif",
       "created_at": "2026-12-15T05:15:54.732592",
       "frame_count": 3
+    },
+    {
+      "gif_number": 536,
+      "icon_ids": [
+        560,
+        561,
+        562
+      ],
+      "icon_names": [
+        "chest physiotherapy",
+        "chiropractic therapy",
+        "cupping therapy"
+      ],
+      "gif_path": "output/animation_560.gif",
+      "created_at": "2026-12-15T11:16:02.549882",
+      "frame_count": 3
     }
   ]
 }
