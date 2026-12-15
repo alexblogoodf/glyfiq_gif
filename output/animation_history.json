@@ -8543,6 +8543,22 @@
       "gif_path": "output/animation_558.gif",
       "created_at": "2026-12-14T23:16:03.219320",
       "frame_count": 3
+    },
+    {
+      "gif_number": 535,
+      "icon_ids": [
+        559,
+        560,
+        561
+      ],
+      "icon_names": [
+        "avoid surgery",
+        "chest physiotherapy",
+        "chiropractic therapy"
+      ],
+      "gif_path": "output/animation_559.gif",
+      "created_at": "2026-12-15T05:15:54.732592",
+      "frame_count": 3
     }
   ]
 }
