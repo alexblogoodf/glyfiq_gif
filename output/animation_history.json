@@ -8591,6 +8591,22 @@
       "gif_path": "output/animation_561.gif",
       "created_at": "2026-12-15T17:16:08.560866",
       "frame_count": 3
+    },
+    {
+      "gif_number": 538,
+      "icon_ids": [
+        562,
+        563,
+        564
+      ],
+      "icon_names": [
+        "cupping therapy",
+        "dry needling",
+        "female physio"
+      ],
+      "gif_path": "output/animation_562.gif",
+      "created_at": "2026-12-15T23:16:03.923731",
+      "frame_count": 3
     }
   ]
 }
