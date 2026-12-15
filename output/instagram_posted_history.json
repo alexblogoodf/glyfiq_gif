@@ -3496,7 +3496,20 @@
       "template": 4,
       "buffer_post_id": "6b20797c48a3319c55049a3d",
       "posted_at": "2026-12-14T23:20:35.067853"
+    },
+    {
+      "gif_number": 270,
+      "gif_path": "output/animation_293.gif",
+      "mp4_path": "output/animation_293.mp4",
+      "icon_names": [
+        "slight fatigue",
+        "full of energy",
+        "insomnia"
+      ],
+      "template": 5,
+      "buffer_post_id": "6b2192be775bf43bef05fdd9",
+      "posted_at": "2026-12-15T19:20:36.749384"
     }
   ],
-  "posts_count": 269
+  "posts_count": 270
 }
