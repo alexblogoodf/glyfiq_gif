@@ -3024,7 +3024,18 @@
       ],
       "template": 5,
       "posted_at": "2026-12-14T23:05:32.422651"
+    },
+    {
+      "gif_number": 276,
+      "gif_path": "output/animation_299.gif",
+      "icon_names": [
+        "creative block",
+        "torn sheet",
+        "headache"
+      ],
+      "template": 1,
+      "posted_at": "2026-12-15T13:05:35.473400"
     }
   ],
-  "posts_count": 275
+  "posts_count": 276
 }
