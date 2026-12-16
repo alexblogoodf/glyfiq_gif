@@ -3457,7 +3457,20 @@
       "template": 1,
       "facebook_video_id": "3264856023711880",
       "posted_at": "2026-12-15T23:03:26.818536"
+    },
+    {
+      "gif_number": 267,
+      "gif_path": "output/animation_290.gif",
+      "mp4_path": "output/animation_290.mp4",
+      "icon_names": [
+        "tired sitting pose",
+        "communication off",
+        "depressed person"
+      ],
+      "template": 2,
+      "facebook_video_id": "1845645593541388",
+      "posted_at": "2026-12-16T22:03:25.842455"
     }
   ],
-  "posts_count": 266
+  "posts_count": 267
 }
