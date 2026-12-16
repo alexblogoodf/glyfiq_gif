@@ -3046,7 +3046,18 @@
       ],
       "template": 2,
       "posted_at": "2026-12-15T23:05:43.097634"
+    },
+    {
+      "gif_number": 278,
+      "gif_path": "output/animation_301.gif",
+      "icon_names": [
+        "headache",
+        "conversation",
+        "psychologist"
+      ],
+      "template": 3,
+      "posted_at": "2026-12-16T13:05:47.941123"
     }
   ],
-  "posts_count": 277
+  "posts_count": 278
 }
