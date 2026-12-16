@@ -4412,7 +4412,20 @@
       "template": 3,
       "threads_post_id": "18225754417354123",
       "posted_at": "2026-12-16T09:22:23.595557"
+    },
+    {
+      "gif_number": 324,
+      "gif_path": "output/animation_347.gif",
+      "mp4_path": "output/animation_347.mp4",
+      "icon_names": [
+        "couple vaccination",
+        "young couple vaccination",
+        "senior woman vaccination"
+      ],
+      "template": 4,
+      "threads_post_id": "18035948393931377",
+      "posted_at": "2026-12-16T19:22:20.015930"
     }
   ],
-  "posts_count": 323
+  "posts_count": 324
 }
