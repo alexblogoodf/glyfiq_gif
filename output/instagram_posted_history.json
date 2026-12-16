@@ -3535,7 +3535,20 @@
       "template": 2,
       "buffer_post_id": "6b22e43fc1701d6494a035e6",
       "posted_at": "2026-12-16T19:20:37.480801"
+    },
+    {
+      "gif_number": 273,
+      "gif_path": "output/animation_296.gif",
+      "mp4_path": "output/animation_296.mp4",
+      "icon_names": [
+        "appetite disturbance",
+        "exhausted person",
+        "hopeless person"
+      ],
+      "template": 3,
+      "buffer_post_id": "6b231c895124c03760eac6d3",
+      "posted_at": "2026-12-16T23:20:47.671983"
     }
   ],
-  "posts_count": 272
+  "posts_count": 273
 }
