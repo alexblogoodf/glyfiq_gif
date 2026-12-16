@@ -3522,7 +3522,20 @@
       "template": 1,
       "buffer_post_id": "6b21cafe71a67a0ed8d5a7dc",
       "posted_at": "2026-12-15T23:20:36.794940"
+    },
+    {
+      "gif_number": 272,
+      "gif_path": "output/animation_295.gif",
+      "mp4_path": "output/animation_295.mp4",
+      "icon_names": [
+        "insomnia",
+        "appetite disturbance",
+        "exhausted person"
+      ],
+      "template": 2,
+      "buffer_post_id": "6b22e43fc1701d6494a035e6",
+      "posted_at": "2026-12-16T19:20:37.480801"
     }
   ],
-  "posts_count": 271
+  "posts_count": 272
 }
