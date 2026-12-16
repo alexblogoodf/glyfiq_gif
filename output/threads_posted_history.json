@@ -4399,7 +4399,20 @@
       "template": 2,
       "threads_post_id": "18140389072814186",
       "posted_at": "2026-12-15T23:22:16.651280"
+    },
+    {
+      "gif_number": 323,
+      "gif_path": "output/animation_346.gif",
+      "mp4_path": "output/animation_346.mp4",
+      "icon_names": [
+        "unsuccessful check up",
+        "couple vaccination",
+        "young couple vaccination"
+      ],
+      "template": 3,
+      "threads_post_id": "18225754417354123",
+      "posted_at": "2026-12-16T09:22:23.595557"
     }
   ],
-  "posts_count": 322
+  "posts_count": 323
 }
