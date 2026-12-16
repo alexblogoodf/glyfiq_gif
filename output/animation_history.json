@@ -8607,6 +8607,22 @@
       "gif_path": "output/animation_562.gif",
       "created_at": "2026-12-15T23:16:03.923731",
       "frame_count": 3
+    },
+    {
+      "gif_number": 539,
+      "icon_ids": [
+        563,
+        564,
+        565
+      ],
+      "icon_names": [
+        "dry needling",
+        "female physio",
+        "neuro physiotherapy"
+      ],
+      "gif_path": "output/animation_563.gif",
+      "created_at": "2026-12-16T05:16:01.865840",
+      "frame_count": 3
     }
   ]
 }
