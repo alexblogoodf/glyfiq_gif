@@ -8703,6 +8703,22 @@
       "gif_path": "output/animation_568.gif",
       "created_at": "2026-12-17T11:16:08.509662",
       "frame_count": 3
+    },
+    {
+      "gif_number": 545,
+      "icon_ids": [
+        569,
+        570,
+        571
+      ],
+      "icon_names": [
+        "physiotherapy at home",
+        "post surgery care",
+        "sports physiotherapy"
+      ],
+      "gif_path": "output/animation_569.gif",
+      "created_at": "2026-12-17T17:16:16.734495",
+      "frame_count": 3
     }
   ]
 }
