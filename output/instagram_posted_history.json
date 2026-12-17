@@ -3548,7 +3548,20 @@
       "template": 3,
       "buffer_post_id": "6b231c895124c03760eac6d3",
       "posted_at": "2026-12-16T23:20:47.671983"
+    },
+    {
+      "gif_number": 274,
+      "gif_path": "output/animation_297.gif",
+      "mp4_path": "output/animation_297.mp4",
+      "icon_names": [
+        "exhausted person",
+        "hopeless person",
+        "creative block"
+      ],
+      "template": 4,
+      "buffer_post_id": "6b2435bb32c07eb2cb68cfbf",
+      "posted_at": "2026-12-17T19:20:34.280672"
     }
   ],
-  "posts_count": 273
+  "posts_count": 274
 }
