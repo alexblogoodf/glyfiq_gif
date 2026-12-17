@@ -1247,7 +1247,19 @@
       "template": 4,
       "title": "Cms account, Medical billing & Turn-key operation — Part of 6,000+ Medical Icons",
       "posted_at": "2026-12-17T17:51:03.573279"
+    },
+    {
+      "gif_number": 105,
+      "gif_path": "output/animation_105.gif",
+      "icon_names": [
+        "medical billing",
+        "turn-key operation",
+        "direct pay option"
+      ],
+      "template": 5,
+      "title": "Medical billing, Turn-key operation & Direct pay option — Which One Do You Need?",
+      "posted_at": "2026-12-17T21:56:40.878707"
     }
   ],
-  "posts_count": 104
+  "posts_count": 105
 }
