@@ -3179,7 +3179,19 @@
       ],
       "template": 5,
       "posted_at": "2026-12-17T22:17:43.434007"
+    },
+    {
+      "gif_number": 266,
+      "gif_path": "output/animation_289.gif",
+      "mp4_path": "output/animation_289.mp4",
+      "icon_names": [
+        "accepted briefcase",
+        "tired sitting pose",
+        "communication off"
+      ],
+      "template": 1,
+      "posted_at": "2026-12-17T23:17:38.807519"
     }
   ],
-  "posts_count": 265
+  "posts_count": 266
 }
