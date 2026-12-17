@@ -4451,7 +4451,20 @@
       "template": 1,
       "threads_post_id": "17919202170560413",
       "posted_at": "2026-12-17T09:22:18.746562"
+    },
+    {
+      "gif_number": 327,
+      "gif_path": "output/animation_350.gif",
+      "mp4_path": "output/animation_350.mp4",
+      "icon_names": [
+        "elderly man vaccination",
+        "senior vaccination",
+        "senior couple vaccination"
+      ],
+      "template": 2,
+      "threads_post_id": "18089463374711625",
+      "posted_at": "2026-12-17T19:22:17.210320"
     }
   ],
-  "posts_count": 326
+  "posts_count": 327
 }
