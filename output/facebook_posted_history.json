@@ -3496,7 +3496,20 @@
       "template": 4,
       "facebook_video_id": "1129152720156586",
       "posted_at": "2026-12-17T22:03:33.919611"
+    },
+    {
+      "gif_number": 270,
+      "gif_path": "output/animation_293.gif",
+      "mp4_path": "output/animation_293.mp4",
+      "icon_names": [
+        "slight fatigue",
+        "full of energy",
+        "insomnia"
+      ],
+      "template": 5,
+      "facebook_video_id": "1714139330450860",
+      "posted_at": "2026-12-17T23:03:27.490722"
     }
   ],
-  "posts_count": 269
+  "posts_count": 270
 }
