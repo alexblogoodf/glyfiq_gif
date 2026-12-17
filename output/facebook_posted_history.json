@@ -3483,7 +3483,20 @@
       "template": 3,
       "facebook_video_id": "3869465036539676",
       "posted_at": "2026-12-16T23:03:31.244250"
+    },
+    {
+      "gif_number": 269,
+      "gif_path": "output/animation_292.gif",
+      "mp4_path": "output/animation_292.mp4",
+      "icon_names": [
+        "depressed person",
+        "slight fatigue",
+        "full of energy"
+      ],
+      "template": 4,
+      "facebook_video_id": "1129152720156586",
+      "posted_at": "2026-12-17T22:03:33.919611"
     }
   ],
-  "posts_count": 268
+  "posts_count": 269
 }
