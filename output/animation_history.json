@@ -8671,6 +8671,22 @@
       "gif_path": "output/animation_566.gif",
       "created_at": "2026-12-16T23:15:52.143642",
       "frame_count": 3
+    },
+    {
+      "gif_number": 543,
+      "icon_ids": [
+        567,
+        568,
+        569
+      ],
+      "icon_names": [
+        "orthopedic physiotherapy",
+        "pediatrics physiotherapy",
+        "physiotherapy at home"
+      ],
+      "gif_path": "output/animation_567.gif",
+      "created_at": "2026-12-17T05:16:07.359401",
+      "frame_count": 3
     }
   ]
 }
