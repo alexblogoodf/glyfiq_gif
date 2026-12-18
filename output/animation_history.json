@@ -8751,6 +8751,22 @@
       "gif_path": "output/animation_571.gif",
       "created_at": "2026-12-18T05:16:12.539646",
       "frame_count": 3
+    },
+    {
+      "gif_number": 548,
+      "icon_ids": [
+        572,
+        573,
+        574
+      ],
+      "icon_names": [
+        "gymnastics",
+        "charity",
+        "helping hand"
+      ],
+      "gif_path": "output/animation_572.gif",
+      "created_at": "2026-12-18T11:15:55.441164",
+      "frame_count": 3
     }
   ]
 }
