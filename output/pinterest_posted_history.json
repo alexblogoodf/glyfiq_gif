@@ -1271,7 +1271,19 @@
       "template": 1,
       "title": "Turn-key operation, Direct pay option & Prior authorization — Medical & Health Icons",
       "posted_at": "2026-12-18T17:36:47.510329"
+    },
+    {
+      "gif_number": 107,
+      "gif_path": "output/animation_107.gif",
+      "icon_names": [
+        "direct pay option",
+        "prior authorization",
+        "2019-nCov"
+      ],
+      "template": 2,
+      "title": "Direct pay option, Prior authorization & 2019-nCov — Glyfiq Figma & Framer Plugin",
+      "posted_at": "2026-12-18T21:48:17.864565"
     }
   ],
-  "posts_count": 106
+  "posts_count": 107
 }
