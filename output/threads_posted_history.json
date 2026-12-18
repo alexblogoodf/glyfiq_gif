@@ -4490,7 +4490,20 @@
       "template": 4,
       "threads_post_id": "18118070728871827",
       "posted_at": "2026-12-18T09:22:24.939189"
+    },
+    {
+      "gif_number": 330,
+      "gif_path": "output/animation_353.gif",
+      "mp4_path": "output/animation_353.mp4",
+      "icon_names": [
+        "female vaccination",
+        "male vaccination",
+        "family vaccination"
+      ],
+      "template": 5,
+      "threads_post_id": "17948599005389748",
+      "posted_at": "2026-12-18T19:22:29.547251"
     }
   ],
-  "posts_count": 329
+  "posts_count": 330
 }
