@@ -3522,7 +3522,20 @@
       "template": 1,
       "facebook_video_id": "3352195525170313",
       "posted_at": "2026-12-18T22:03:31.811599"
+    },
+    {
+      "gif_number": 272,
+      "gif_path": "output/animation_295.gif",
+      "mp4_path": "output/animation_295.mp4",
+      "icon_names": [
+        "insomnia",
+        "appetite disturbance",
+        "exhausted person"
+      ],
+      "template": 2,
+      "facebook_video_id": "1037808905396182",
+      "posted_at": "2026-12-18T23:03:30.366247"
     }
   ],
-  "posts_count": 271
+  "posts_count": 272
 }
