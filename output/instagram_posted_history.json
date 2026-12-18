@@ -3587,7 +3587,20 @@
       "template": 1,
       "buffer_post_id": "6b25874144cf8408dadeab9f",
       "posted_at": "2026-12-18T19:20:39.803378"
+    },
+    {
+      "gif_number": 277,
+      "gif_path": "output/animation_300.gif",
+      "mp4_path": "output/animation_300.mp4",
+      "icon_names": [
+        "torn sheet",
+        "headache",
+        "conversation"
+      ],
+      "template": 2,
+      "buffer_post_id": "6b25bf882b6ec5ec49467e4d",
+      "posted_at": "2026-12-18T23:20:46.272267"
     }
   ],
-  "posts_count": 276
+  "posts_count": 277
 }
