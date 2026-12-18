@@ -3090,7 +3090,18 @@
       ],
       "template": 1,
       "posted_at": "2026-12-17T23:05:39.133636"
+    },
+    {
+      "gif_number": 282,
+      "gif_path": "output/animation_305.gif",
+      "icon_names": [
+        "mental clarity",
+        "tablet",
+        "sleeplessness"
+      ],
+      "template": 2,
+      "posted_at": "2026-12-18T13:05:40.872361"
     }
   ],
-  "posts_count": 281
+  "posts_count": 282
 }
