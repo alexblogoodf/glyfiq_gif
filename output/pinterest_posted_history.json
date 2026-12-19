@@ -1283,7 +1283,19 @@
       "template": 2,
       "title": "Direct pay option, Prior authorization & 2019-nCov — Glyfiq Figma & Framer Plugin",
       "posted_at": "2026-12-18T21:48:17.864565"
+    },
+    {
+      "gif_number": 108,
+      "gif_path": "output/animation_108.gif",
+      "icon_names": [
+        "prior authorization",
+        "2019-nCov",
+        "hand washing"
+      ],
+      "template": 3,
+      "title": "Prior authorization, 2019-nCov & Hand washing — Healthcare UI Icons",
+      "posted_at": "2026-12-19T16:52:27.594647"
     }
   ],
-  "posts_count": 107
+  "posts_count": 108
 }
