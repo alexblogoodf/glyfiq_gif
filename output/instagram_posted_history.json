@@ -3600,7 +3600,20 @@
       "template": 2,
       "buffer_post_id": "6b25bf882b6ec5ec49467e4d",
       "posted_at": "2026-12-18T23:20:46.272267"
+    },
+    {
+      "gif_number": 278,
+      "gif_path": "output/animation_301.gif",
+      "mp4_path": "output/animation_301.mp4",
+      "icon_names": [
+        "headache",
+        "conversation",
+        "psychologist"
+      ],
+      "template": 3,
+      "buffer_post_id": "6b26d8bfba690c34a1f38a7c",
+      "posted_at": "2026-12-19T19:20:38.043109"
     }
   ],
-  "posts_count": 277
+  "posts_count": 278
 }
