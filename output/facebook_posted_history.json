@@ -3548,7 +3548,20 @@
       "template": 3,
       "facebook_video_id": "1149242038164677",
       "posted_at": "2026-12-19T22:03:39.095977"
+    },
+    {
+      "gif_number": 274,
+      "gif_path": "output/animation_297.gif",
+      "mp4_path": "output/animation_297.mp4",
+      "icon_names": [
+        "exhausted person",
+        "hopeless person",
+        "creative block"
+      ],
+      "template": 4,
+      "facebook_video_id": "1055077167669948",
+      "posted_at": "2026-12-19T23:03:32.237566"
     }
   ],
-  "posts_count": 273
+  "posts_count": 274
 }
