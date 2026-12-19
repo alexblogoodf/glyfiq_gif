@@ -3112,7 +3112,18 @@
       ],
       "template": 3,
       "posted_at": "2026-12-18T23:05:40.399041"
+    },
+    {
+      "gif_number": 284,
+      "gif_path": "output/animation_307.gif",
+      "icon_names": [
+        "sleeplessness",
+        "sleeping pillow",
+        "spa"
+      ],
+      "template": 4,
+      "posted_at": "2026-12-19T13:05:40.642779"
     }
   ],
-  "posts_count": 283
+  "posts_count": 284
 }
