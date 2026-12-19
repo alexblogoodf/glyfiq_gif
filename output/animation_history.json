@@ -8815,6 +8815,22 @@
       "gif_path": "output/animation_575.gif",
       "created_at": "2026-12-19T05:16:02.612053",
       "frame_count": 3
+    },
+    {
+      "gif_number": 552,
+      "icon_ids": [
+        576,
+        577,
+        578
+      ],
+      "icon_names": [
+        "parents and child",
+        "foster family",
+        "family caregivers"
+      ],
+      "gif_path": "output/animation_576.gif",
+      "created_at": "2026-12-19T11:16:28.393453",
+      "frame_count": 3
     }
   ]
 }
