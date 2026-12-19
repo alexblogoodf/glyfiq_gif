@@ -8847,6 +8847,22 @@
       "gif_path": "output/animation_577.gif",
       "created_at": "2026-12-19T17:15:59.258863",
       "frame_count": 3
+    },
+    {
+      "gif_number": 554,
+      "icon_ids": [
+        578,
+        579,
+        580
+      ],
+      "icon_names": [
+        "family caregivers",
+        "child's choice",
+        "custody"
+      ],
+      "gif_path": "output/animation_578.gif",
+      "created_at": "2026-12-19T23:15:59.217190",
+      "frame_count": 3
     }
   ]
 }
