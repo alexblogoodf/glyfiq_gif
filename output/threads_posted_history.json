@@ -4542,7 +4542,20 @@
       "template": 3,
       "threads_post_id": "17883304122564991",
       "posted_at": "2026-12-19T19:22:35.344781"
+    },
+    {
+      "gif_number": 334,
+      "gif_path": "output/animation_357.gif",
+      "mp4_path": "output/animation_357.mp4",
+      "icon_names": [
+        "male protection",
+        "nurse vaccination",
+        "elderly woman vaccination"
+      ],
+      "template": 4,
+      "threads_post_id": "18087001268342493",
+      "posted_at": "2026-12-19T23:22:24.271138"
     }
   ],
-  "posts_count": 333
+  "posts_count": 334
 }
