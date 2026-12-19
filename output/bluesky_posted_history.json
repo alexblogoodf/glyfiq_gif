@@ -2265,7 +2265,18 @@
       ],
       "template": 1,
       "posted_at": "2026-12-19T05:19:35.865107"
+    },
+    {
+      "gif_number": 207,
+      "gif_path": "output/animation_208.gif",
+      "icon_names": [
+        "cesarean section",
+        "intrauterine insemination",
+        "bacteria test"
+      ],
+      "template": 2,
+      "posted_at": "2026-12-19T11:19:35.911685"
     }
   ],
-  "posts_count": 206
+  "posts_count": 207
 }
