@@ -1295,7 +1295,19 @@
       "template": 3,
       "title": "Prior authorization, 2019-nCov & Hand washing — Healthcare UI Icons",
       "posted_at": "2026-12-19T16:52:27.594647"
+    },
+    {
+      "gif_number": 109,
+      "gif_path": "output/animation_109.gif",
+      "icon_names": [
+        "2019-nCov",
+        "hand washing",
+        "medical mask"
+      ],
+      "template": 4,
+      "title": "2019-nCov, Hand washing & Medical mask — Part of 6,000+ Medical Icons",
+      "posted_at": "2026-12-19T21:06:49.650962"
     }
   ],
-  "posts_count": 108
+  "posts_count": 109
 }
