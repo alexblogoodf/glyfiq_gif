@@ -8895,6 +8895,22 @@
       "gif_path": "output/animation_580.gif",
       "created_at": "2026-12-20T11:16:13.389594",
       "frame_count": 3
+    },
+    {
+      "gif_number": 557,
+      "icon_ids": [
+        581,
+        582,
+        583
+      ],
+      "icon_names": [
+        "family court",
+        "orphan",
+        "adoptive parents"
+      ],
+      "gif_path": "output/animation_581.gif",
+      "created_at": "2026-12-20T17:16:09.017069",
+      "frame_count": 3
     }
   ]
 }
