@@ -8863,6 +8863,22 @@
       "gif_path": "output/animation_578.gif",
       "created_at": "2026-12-19T23:15:59.217190",
       "frame_count": 3
+    },
+    {
+      "gif_number": 555,
+      "icon_ids": [
+        579,
+        580,
+        581
+      ],
+      "icon_names": [
+        "child's choice",
+        "custody",
+        "family court"
+      ],
+      "gif_path": "output/animation_579.gif",
+      "created_at": "2026-12-20T05:15:59.586957",
+      "frame_count": 3
     }
   ]
 }
