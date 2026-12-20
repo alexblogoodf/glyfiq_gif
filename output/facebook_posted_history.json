@@ -3561,7 +3561,20 @@
       "template": 4,
       "facebook_video_id": "1055077167669948",
       "posted_at": "2026-12-19T23:03:32.237566"
+    },
+    {
+      "gif_number": 275,
+      "gif_path": "output/animation_298.gif",
+      "mp4_path": "output/animation_298.mp4",
+      "icon_names": [
+        "hopeless person",
+        "creative block",
+        "torn sheet"
+      ],
+      "template": 5,
+      "facebook_video_id": "2419048718912651",
+      "posted_at": "2026-12-20T22:03:33.045687"
     }
   ],
-  "posts_count": 274
+  "posts_count": 275
 }
