@@ -4581,7 +4581,20 @@
       "template": 1,
       "threads_post_id": "18363499249168390",
       "posted_at": "2026-12-20T19:22:19.304068"
+    },
+    {
+      "gif_number": 337,
+      "gif_path": "output/animation_360.gif",
+      "mp4_path": "output/animation_360.mp4",
+      "icon_names": [
+        "elderly man protection",
+        "medical staff vaccination",
+        "female protection"
+      ],
+      "template": 2,
+      "threads_post_id": "18081210377757043",
+      "posted_at": "2026-12-20T23:22:24.351321"
     }
   ],
-  "posts_count": 336
+  "posts_count": 337
 }
