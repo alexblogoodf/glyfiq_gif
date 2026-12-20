@@ -1307,7 +1307,19 @@
       "template": 4,
       "title": "2019-nCov, Hand washing & Medical mask — Part of 6,000+ Medical Icons",
       "posted_at": "2026-12-19T21:06:49.650962"
+    },
+    {
+      "gif_number": 110,
+      "gif_path": "output/animation_110.gif",
+      "icon_names": [
+        "hand washing",
+        "medical mask",
+        "person-to-person"
+      ],
+      "template": 5,
+      "title": "Hand washing, Medical mask & Person-to-person — Which One Do You Need?",
+      "posted_at": "2026-12-20T17:07:16.419900"
     }
   ],
-  "posts_count": 109
+  "posts_count": 110
 }
