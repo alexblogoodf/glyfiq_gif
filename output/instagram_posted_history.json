@@ -3626,7 +3626,20 @@
       "template": 4,
       "buffer_post_id": "6b2710feba690c34a106fb6c",
       "posted_at": "2026-12-19T23:20:36.806145"
+    },
+    {
+      "gif_number": 280,
+      "gif_path": "output/animation_303.gif",
+      "mp4_path": "output/animation_303.mp4",
+      "icon_names": [
+        "psychologist",
+        "vacation",
+        "mental clarity"
+      ],
+      "template": 5,
+      "buffer_post_id": "6b282a41f2c012c1b7766c22",
+      "posted_at": "2026-12-20T19:20:40.233320"
     }
   ],
-  "posts_count": 279
+  "posts_count": 280
 }
