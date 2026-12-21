@@ -8927,6 +8927,22 @@
       "gif_path": "output/animation_582.gif",
       "created_at": "2026-12-20T23:16:01.929701",
       "frame_count": 3
+    },
+    {
+      "gif_number": 559,
+      "icon_ids": [
+        583,
+        584,
+        585
+      ],
+      "icon_names": [
+        "adoptive parents",
+        "give love",
+        "home care"
+      ],
+      "gif_path": "output/animation_583.gif",
+      "created_at": "2026-12-21T05:16:28.694407",
+      "frame_count": 3
     }
   ]
 }
