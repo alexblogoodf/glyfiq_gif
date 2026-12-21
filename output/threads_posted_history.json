@@ -4594,7 +4594,20 @@
       "template": 2,
       "threads_post_id": "18081210377757043",
       "posted_at": "2026-12-20T23:22:24.351321"
+    },
+    {
+      "gif_number": 338,
+      "gif_path": "output/animation_361.gif",
+      "mp4_path": "output/animation_361.mp4",
+      "icon_names": [
+        "medical staff vaccination",
+        "female protection",
+        "vaccine access"
+      ],
+      "template": 3,
+      "threads_post_id": "18143341789658816",
+      "posted_at": "2026-12-21T09:22:36.714377"
     }
   ],
-  "posts_count": 337
+  "posts_count": 338
 }
