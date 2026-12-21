@@ -3275,7 +3275,19 @@
       ],
       "template": 3,
       "posted_at": "2026-12-21T22:17:56.489659"
+    },
+    {
+      "gif_number": 274,
+      "gif_path": "output/animation_297.gif",
+      "mp4_path": "output/animation_297.mp4",
+      "icon_names": [
+        "exhausted person",
+        "hopeless person",
+        "creative block"
+      ],
+      "template": 4,
+      "posted_at": "2026-12-21T23:17:41.905819"
     }
   ],
-  "posts_count": 273
+  "posts_count": 274
 }
