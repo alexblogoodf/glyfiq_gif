@@ -4620,7 +4620,20 @@
       "template": 4,
       "threads_post_id": "18019041116989591",
       "posted_at": "2026-12-21T19:22:26.867442"
+    },
+    {
+      "gif_number": 340,
+      "gif_path": "output/animation_363.gif",
+      "mp4_path": "output/animation_363.mp4",
+      "icon_names": [
+        "vaccine access",
+        "disabled person vaccination",
+        "community immunity"
+      ],
+      "template": 5,
+      "threads_post_id": "18127529158946717",
+      "posted_at": "2026-12-21T23:22:25.226890"
     }
   ],
-  "posts_count": 339
+  "posts_count": 340
 }
