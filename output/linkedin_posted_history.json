@@ -3263,7 +3263,19 @@
       ],
       "template": 2,
       "posted_at": "2026-12-20T23:17:38.762928"
+    },
+    {
+      "gif_number": 273,
+      "gif_path": "output/animation_296.gif",
+      "mp4_path": "output/animation_296.mp4",
+      "icon_names": [
+        "appetite disturbance",
+        "exhausted person",
+        "hopeless person"
+      ],
+      "template": 3,
+      "posted_at": "2026-12-21T22:17:56.489659"
     }
   ],
-  "posts_count": 272
+  "posts_count": 273
 }
