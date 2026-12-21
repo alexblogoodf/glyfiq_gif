@@ -3587,7 +3587,20 @@
       "template": 1,
       "facebook_video_id": "1201049459273486",
       "posted_at": "2026-12-20T23:03:42.206075"
+    },
+    {
+      "gif_number": 277,
+      "gif_path": "output/animation_300.gif",
+      "mp4_path": "output/animation_300.mp4",
+      "icon_names": [
+        "torn sheet",
+        "headache",
+        "conversation"
+      ],
+      "template": 2,
+      "facebook_video_id": "1235998938991942",
+      "posted_at": "2026-12-21T22:03:49.422355"
     }
   ],
-  "posts_count": 276
+  "posts_count": 277
 }
