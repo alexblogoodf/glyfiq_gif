@@ -3600,7 +3600,20 @@
       "template": 2,
       "facebook_video_id": "1235998938991942",
       "posted_at": "2026-12-21T22:03:49.422355"
+    },
+    {
+      "gif_number": 278,
+      "gif_path": "output/animation_301.gif",
+      "mp4_path": "output/animation_301.mp4",
+      "icon_names": [
+        "headache",
+        "conversation",
+        "psychologist"
+      ],
+      "template": 3,
+      "facebook_video_id": "1431837718767224",
+      "posted_at": "2026-12-21T23:03:46.042743"
     }
   ],
-  "posts_count": 277
+  "posts_count": 278
 }
