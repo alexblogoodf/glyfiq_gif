@@ -1331,7 +1331,19 @@
       "template": 1,
       "title": "Medical mask, Person-to-person & Pneumonia — Medical & Health Icons",
       "posted_at": "2026-12-20T21:22:59.916582"
+    },
+    {
+      "gif_number": 112,
+      "gif_path": "output/animation_112.gif",
+      "icon_names": [
+        "person-to-person",
+        "pneumonia",
+        "virus"
+      ],
+      "template": 2,
+      "title": "Person-to-person, Pneumonia & Virus — Glyfiq Figma & Framer Plugin",
+      "posted_at": "2026-12-21T20:58:53.704403"
     }
   ],
-  "posts_count": 111
+  "posts_count": 112
 }
