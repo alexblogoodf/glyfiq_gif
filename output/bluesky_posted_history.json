@@ -2364,7 +2364,18 @@
       ],
       "template": 5,
       "posted_at": "2026-12-21T11:19:35.953992"
+    },
+    {
+      "gif_number": 216,
+      "gif_path": "output/animation_217.gif",
+      "icon_names": [
+        "brain and thinking",
+        "emotional reasoning",
+        "logical thinking"
+      ],
+      "template": 1,
+      "posted_at": "2026-12-21T17:19:37.418261"
     }
   ],
-  "posts_count": 215
+  "posts_count": 216
 }
