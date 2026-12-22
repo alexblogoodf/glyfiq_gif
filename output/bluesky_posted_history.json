@@ -2397,7 +2397,18 @@
       ],
       "template": 3,
       "posted_at": "2026-12-22T05:19:37.875551"
+    },
+    {
+      "gif_number": 219,
+      "gif_path": "output/animation_220.gif",
+      "icon_names": [
+        "obsession",
+        "inner dialogue",
+        "emotions"
+      ],
+      "template": 4,
+      "posted_at": "2026-12-22T11:19:35.666682"
     }
   ],
-  "posts_count": 218
+  "posts_count": 219
 }
