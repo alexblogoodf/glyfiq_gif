@@ -1343,7 +1343,19 @@
       "template": 2,
       "title": "Person-to-person, Pneumonia & Virus — Glyfiq Figma & Framer Plugin",
       "posted_at": "2026-12-21T20:58:53.704403"
+    },
+    {
+      "gif_number": 113,
+      "gif_path": "output/animation_113.gif",
+      "icon_names": [
+        "pneumonia",
+        "virus",
+        "bronchitis"
+      ],
+      "template": 3,
+      "title": "Pneumonia, Virus & Bronchitis — Healthcare UI Icons",
+      "posted_at": "2026-12-22T19:03:36.606645"
     }
   ],
-  "posts_count": 112
+  "posts_count": 113
 }
