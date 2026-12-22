@@ -3691,7 +3691,20 @@
       "template": 4,
       "buffer_post_id": "6b2acd3f97b6cc552151264d",
       "posted_at": "2026-12-22T19:20:37.397788"
+    },
+    {
+      "gif_number": 285,
+      "gif_path": "output/animation_308.gif",
+      "mp4_path": "output/animation_308.mp4",
+      "icon_names": [
+        "sleeping pillow",
+        "spa",
+        "cocktail"
+      ],
+      "template": 5,
+      "buffer_post_id": "6b2b0582a30292cd832e2c56",
+      "posted_at": "2026-12-22T23:20:40.973801"
     }
   ],
-  "posts_count": 284
+  "posts_count": 285
 }
