@@ -9039,6 +9039,22 @@
       "gif_path": "output/animation_589.gif",
       "created_at": "2026-12-22T17:16:05.544933",
       "frame_count": 3
+    },
+    {
+      "gif_number": 566,
+      "icon_ids": [
+        590,
+        591,
+        592
+      ],
+      "icon_names": [
+        "creativity",
+        "vector",
+        "paint palette"
+      ],
+      "gif_path": "output/animation_590.gif",
+      "created_at": "2026-12-22T23:15:58.043787",
+      "frame_count": 3
     }
   ]
 }
