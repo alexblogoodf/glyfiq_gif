@@ -3626,7 +3626,20 @@
       "template": 4,
       "facebook_video_id": "2662928777511395",
       "posted_at": "2026-12-22T22:03:33.639134"
+    },
+    {
+      "gif_number": 280,
+      "gif_path": "output/animation_303.gif",
+      "mp4_path": "output/animation_303.mp4",
+      "icon_names": [
+        "psychologist",
+        "vacation",
+        "mental clarity"
+      ],
+      "template": 5,
+      "facebook_video_id": "1157683250231354",
+      "posted_at": "2026-12-22T23:03:46.813518"
     }
   ],
-  "posts_count": 279
+  "posts_count": 280
 }
