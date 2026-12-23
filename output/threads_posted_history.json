@@ -4685,7 +4685,20 @@
       "template": 4,
       "threads_post_id": "18448238878182522",
       "posted_at": "2026-12-23T09:22:26.822120"
+    },
+    {
+      "gif_number": 345,
+      "gif_path": "output/animation_368.gif",
+      "mp4_path": "output/animation_368.mp4",
+      "icon_names": [
+        "elderly care",
+        "assisted living",
+        "caregiver"
+      ],
+      "template": 5,
+      "threads_post_id": "18115549196259254",
+      "posted_at": "2026-12-23T19:22:26.294860"
     }
   ],
-  "posts_count": 344
+  "posts_count": 345
 }
