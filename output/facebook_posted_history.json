@@ -3639,7 +3639,20 @@
       "template": 5,
       "facebook_video_id": "1157683250231354",
       "posted_at": "2026-12-22T23:03:46.813518"
+    },
+    {
+      "gif_number": 281,
+      "gif_path": "output/animation_304.gif",
+      "mp4_path": "output/animation_304.mp4",
+      "icon_names": [
+        "vacation",
+        "mental clarity",
+        "tablet"
+      ],
+      "template": 1,
+      "facebook_video_id": "1865250974723410",
+      "posted_at": "2026-12-23T22:03:31.480159"
     }
   ],
-  "posts_count": 280
+  "posts_count": 281
 }
