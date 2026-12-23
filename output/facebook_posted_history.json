@@ -3652,7 +3652,20 @@
       "template": 1,
       "facebook_video_id": "1865250974723410",
       "posted_at": "2026-12-23T22:03:31.480159"
+    },
+    {
+      "gif_number": 282,
+      "gif_path": "output/animation_305.gif",
+      "mp4_path": "output/animation_305.mp4",
+      "icon_names": [
+        "mental clarity",
+        "tablet",
+        "sleeplessness"
+      ],
+      "template": 2,
+      "facebook_video_id": "2502075263529312",
+      "posted_at": "2026-12-23T23:03:50.410720"
     }
   ],
-  "posts_count": 281
+  "posts_count": 282
 }
