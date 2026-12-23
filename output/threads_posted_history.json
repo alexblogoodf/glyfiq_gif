@@ -4698,7 +4698,20 @@
       "template": 5,
       "threads_post_id": "18115549196259254",
       "posted_at": "2026-12-23T19:22:26.294860"
+    },
+    {
+      "gif_number": 346,
+      "gif_path": "output/animation_369.gif",
+      "mp4_path": "output/animation_369.mp4",
+      "icon_names": [
+        "assisted living",
+        "caregiver",
+        "hospital minimalistic"
+      ],
+      "template": 1,
+      "threads_post_id": "18138051988666794",
+      "posted_at": "2026-12-23T23:22:21.913652"
     }
   ],
-  "posts_count": 345
+  "posts_count": 346
 }
