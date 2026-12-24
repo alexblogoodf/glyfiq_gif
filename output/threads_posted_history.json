@@ -4711,7 +4711,20 @@
       "template": 1,
       "threads_post_id": "18138051988666794",
       "posted_at": "2026-12-23T23:22:21.913652"
+    },
+    {
+      "gif_number": 347,
+      "gif_path": "output/animation_370.gif",
+      "mp4_path": "output/animation_370.mp4",
+      "icon_names": [
+        "caregiver",
+        "hospital minimalistic",
+        "home nurse"
+      ],
+      "template": 2,
+      "threads_post_id": "18483144286136477",
+      "posted_at": "2026-12-24T09:22:24.422880"
     }
   ],
-  "posts_count": 346
+  "posts_count": 347
 }
