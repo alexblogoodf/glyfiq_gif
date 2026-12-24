@@ -3730,7 +3730,20 @@
       "template": 2,
       "buffer_post_id": "6b2c56ffcf4001168b3dce75",
       "posted_at": "2026-12-23T23:20:38.193672"
+    },
+    {
+      "gif_number": 288,
+      "gif_path": "output/animation_311.gif",
+      "mp4_path": "output/animation_311.mp4",
+      "icon_names": [
+        "microscope slides",
+        "prize",
+        "thermal camera"
+      ],
+      "template": 3,
+      "buffer_post_id": "6b2d7050a2e9933895012168",
+      "posted_at": "2026-12-24T19:20:54.639381"
     }
   ],
-  "posts_count": 287
+  "posts_count": 288
 }
