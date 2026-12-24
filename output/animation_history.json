@@ -9167,6 +9167,22 @@
       "gif_path": "output/animation_597.gif",
       "created_at": "2026-12-24T17:15:55.888973",
       "frame_count": 3
+    },
+    {
+      "gif_number": 574,
+      "icon_ids": [
+        598,
+        599,
+        600
+      ],
+      "icon_names": [
+        "same-sex parents",
+        "body care product",
+        "hair care product"
+      ],
+      "gif_path": "output/animation_598.gif",
+      "created_at": "2026-12-24T23:16:03.537766",
+      "frame_count": 3
     }
   ]
 }
