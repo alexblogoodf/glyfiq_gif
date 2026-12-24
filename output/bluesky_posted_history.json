@@ -2507,7 +2507,18 @@
       ],
       "template": 3,
       "posted_at": "2026-12-24T17:19:36.940029"
+    },
+    {
+      "gif_number": 229,
+      "gif_path": "output/animation_230.gif",
+      "icon_names": [
+        "flat foot",
+        "scoliosis",
+        "compression stockings"
+      ],
+      "template": 4,
+      "posted_at": "2026-12-24T23:19:39.623807"
     }
   ],
-  "posts_count": 228
+  "posts_count": 229
 }
