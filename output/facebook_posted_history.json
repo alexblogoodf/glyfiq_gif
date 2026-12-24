@@ -3678,7 +3678,20 @@
       "template": 3,
       "facebook_video_id": "1491608779024991",
       "posted_at": "2026-12-24T22:03:35.448867"
+    },
+    {
+      "gif_number": 284,
+      "gif_path": "output/animation_307.gif",
+      "mp4_path": "output/animation_307.mp4",
+      "icon_names": [
+        "sleeplessness",
+        "sleeping pillow",
+        "spa"
+      ],
+      "template": 4,
+      "facebook_video_id": "1169574825658177",
+      "posted_at": "2026-12-24T23:03:34.647996"
     }
   ],
-  "posts_count": 283
+  "posts_count": 284
 }
