@@ -3743,7 +3743,20 @@
       "template": 3,
       "buffer_post_id": "6b2d7050a2e9933895012168",
       "posted_at": "2026-12-24T19:20:54.639381"
+    },
+    {
+      "gif_number": 289,
+      "gif_path": "output/animation_312.gif",
+      "mp4_path": "output/animation_312.mp4",
+      "icon_names": [
+        "prize",
+        "thermal camera",
+        "thermal scanner C"
+      ],
+      "template": 4,
+      "buffer_post_id": "6b2da885855b5306311832fa",
+      "posted_at": "2026-12-24T23:20:44.158867"
     }
   ],
-  "posts_count": 288
+  "posts_count": 289
 }
