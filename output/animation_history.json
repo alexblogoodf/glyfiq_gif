@@ -9135,6 +9135,22 @@
       "gif_path": "output/animation_595.gif",
       "created_at": "2026-12-24T05:16:08.843251",
       "frame_count": 3
+    },
+    {
+      "gif_number": 572,
+      "icon_ids": [
+        596,
+        597,
+        598
+      ],
+      "icon_names": [
+        "two dads",
+        "two moms",
+        "same-sex parents"
+      ],
+      "gif_path": "output/animation_596.gif",
+      "created_at": "2026-12-24T11:16:02.170761",
+      "frame_count": 3
     }
   ]
 }
