@@ -3347,7 +3347,19 @@
       ],
       "template": 4,
       "posted_at": "2026-12-24T22:17:38.304596"
+    },
+    {
+      "gif_number": 280,
+      "gif_path": "output/animation_303.gif",
+      "mp4_path": "output/animation_303.mp4",
+      "icon_names": [
+        "psychologist",
+        "vacation",
+        "mental clarity"
+      ],
+      "template": 5,
+      "posted_at": "2026-12-24T23:17:38.788508"
     }
   ],
-  "posts_count": 279
+  "posts_count": 280
 }
