@@ -1367,7 +1367,19 @@
       "template": 4,
       "title": "Virus, Bronchitis & Flu — Part of 6,000+ Medical Icons",
       "posted_at": "2026-12-23T18:54:06.816496"
+    },
+    {
+      "gif_number": 115,
+      "gif_path": "output/animation_115.gif",
+      "icon_names": [
+        "bronchitis",
+        "flu",
+        "virus protection"
+      ],
+      "template": 5,
+      "title": "Bronchitis, Flu & Virus protection — Which One Do You Need?",
+      "posted_at": "2026-12-24T18:36:05.094678"
     }
   ],
-  "posts_count": 114
+  "posts_count": 115
 }
