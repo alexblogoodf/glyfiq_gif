@@ -4737,7 +4737,20 @@
       "template": 3,
       "threads_post_id": "18123008960091510",
       "posted_at": "2026-12-24T19:22:29.473622"
+    },
+    {
+      "gif_number": 349,
+      "gif_path": "output/animation_372.gif",
+      "mp4_path": "output/animation_372.mp4",
+      "icon_names": [
+        "home nurse",
+        "delivery service",
+        "long-term care"
+      ],
+      "template": 4,
+      "threads_post_id": "18112137956528276",
+      "posted_at": "2026-12-24T23:22:33.312263"
     }
   ],
-  "posts_count": 348
+  "posts_count": 349
 }
