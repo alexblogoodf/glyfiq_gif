@@ -3359,7 +3359,19 @@
       ],
       "template": 5,
       "posted_at": "2026-12-24T23:17:38.788508"
+    },
+    {
+      "gif_number": 281,
+      "gif_path": "output/animation_304.gif",
+      "mp4_path": "output/animation_304.mp4",
+      "icon_names": [
+        "vacation",
+        "mental clarity",
+        "tablet"
+      ],
+      "template": 1,
+      "posted_at": "2026-12-25T22:17:36.681412"
     }
   ],
-  "posts_count": 280
+  "posts_count": 281
 }
