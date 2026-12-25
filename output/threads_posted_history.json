@@ -4763,7 +4763,20 @@
       "template": 5,
       "threads_post_id": "18149948185718890",
       "posted_at": "2026-12-25T09:22:38.156903"
+    },
+    {
+      "gif_number": 351,
+      "gif_path": "output/animation_374.gif",
+      "mp4_path": "output/animation_374.mp4",
+      "icon_names": [
+        "long-term care",
+        "special diets",
+        "ambulance"
+      ],
+      "template": 1,
+      "threads_post_id": "18164477371516034",
+      "posted_at": "2026-12-25T19:22:27.997650"
     }
   ],
-  "posts_count": 350
+  "posts_count": 351
 }
