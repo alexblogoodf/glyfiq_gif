@@ -3255,7 +3255,18 @@
       ],
       "template": 1,
       "posted_at": "2026-12-25T13:05:39.382291"
+    },
+    {
+      "gif_number": 297,
+      "gif_path": "output/animation_320.gif",
+      "icon_names": [
+        "sanitizer",
+        "ICU ventilator",
+        "oxygen mask"
+      ],
+      "template": 2,
+      "posted_at": "2026-12-25T23:05:41.477218"
     }
   ],
-  "posts_count": 296
+  "posts_count": 297
 }
