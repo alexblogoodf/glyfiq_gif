@@ -3704,7 +3704,20 @@
       "template": 5,
       "facebook_video_id": "1522117589854570",
       "posted_at": "2026-12-25T22:03:35.387572"
+    },
+    {
+      "gif_number": 286,
+      "gif_path": "output/animation_309.gif",
+      "mp4_path": "output/animation_309.mp4",
+      "icon_names": [
+        "spa",
+        "cocktail",
+        "microscope slides"
+      ],
+      "template": 1,
+      "facebook_video_id": "2383621582479056",
+      "posted_at": "2026-12-25T23:03:41.648766"
     }
   ],
-  "posts_count": 285
+  "posts_count": 286
 }
