@@ -9183,6 +9183,22 @@
       "gif_path": "output/animation_598.gif",
       "created_at": "2026-12-24T23:16:03.537766",
       "frame_count": 3
+    },
+    {
+      "gif_number": 575,
+      "icon_ids": [
+        599,
+        600,
+        601
+      ],
+      "icon_names": [
+        "body care product",
+        "hair care product",
+        "organic cosmetics"
+      ],
+      "gif_path": "output/animation_599.gif",
+      "created_at": "2026-12-25T05:16:03.600738",
+      "frame_count": 3
     }
   ]
 }
