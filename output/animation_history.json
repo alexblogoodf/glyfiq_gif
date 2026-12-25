@@ -9231,6 +9231,22 @@
       "gif_path": "output/animation_601.gif",
       "created_at": "2026-12-25T17:16:04.233725",
       "frame_count": 3
+    },
+    {
+      "gif_number": 578,
+      "icon_ids": [
+        602,
+        603,
+        604
+      ],
+      "icon_names": [
+        "mascara and lipstick",
+        "for nails",
+        "vegan beauty"
+      ],
+      "gif_path": "output/animation_602.gif",
+      "created_at": "2026-12-25T23:16:00.391164",
+      "frame_count": 3
     }
   ]
 }
