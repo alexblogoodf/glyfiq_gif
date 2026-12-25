@@ -3756,7 +3756,20 @@
       "template": 4,
       "buffer_post_id": "6b2da885855b5306311832fa",
       "posted_at": "2026-12-24T23:20:44.158867"
+    },
+    {
+      "gif_number": 290,
+      "gif_path": "output/animation_313.gif",
+      "mp4_path": "output/animation_313.mp4",
+      "icon_names": [
+        "thermal camera",
+        "thermal scanner C",
+        "man in mask"
+      ],
+      "template": 5,
+      "buffer_post_id": "6b2ec1c5b153ef714d4a2a9f",
+      "posted_at": "2026-12-25T19:20:43.787627"
     }
   ],
-  "posts_count": 289
+  "posts_count": 290
 }
