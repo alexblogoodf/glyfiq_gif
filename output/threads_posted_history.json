@@ -4776,7 +4776,20 @@
       "template": 1,
       "threads_post_id": "18164477371516034",
       "posted_at": "2026-12-25T19:22:27.997650"
+    },
+    {
+      "gif_number": 352,
+      "gif_path": "output/animation_375.gif",
+      "mp4_path": "output/animation_375.mp4",
+      "icon_names": [
+        "special diets",
+        "ambulance",
+        "24h - awake staff"
+      ],
+      "template": 2,
+      "threads_post_id": "18114177158566848",
+      "posted_at": "2026-12-25T23:22:24.505192"
     }
   ],
-  "posts_count": 351
+  "posts_count": 352
 }
