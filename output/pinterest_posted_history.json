@@ -1379,7 +1379,19 @@
       "template": 5,
       "title": "Bronchitis, Flu & Virus protection — Which One Do You Need?",
       "posted_at": "2026-12-24T18:36:05.094678"
+    },
+    {
+      "gif_number": 116,
+      "gif_path": "output/animation_116.gif",
+      "icon_names": [
+        "flu",
+        "virus protection",
+        "fatigue"
+      ],
+      "template": 1,
+      "title": "Flu, Virus protection & Fatigue — Medical & Health Icons",
+      "posted_at": "2026-12-25T18:37:02.410077"
     }
   ],
-  "posts_count": 115
+  "posts_count": 116
 }
