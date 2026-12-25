@@ -4750,7 +4750,20 @@
       "template": 4,
       "threads_post_id": "18112137956528276",
       "posted_at": "2026-12-24T23:22:33.312263"
+    },
+    {
+      "gif_number": 350,
+      "gif_path": "output/animation_373.gif",
+      "mp4_path": "output/animation_373.mp4",
+      "icon_names": [
+        "delivery service",
+        "long-term care",
+        "special diets"
+      ],
+      "template": 5,
+      "threads_post_id": "18149948185718890",
+      "posted_at": "2026-12-25T09:22:38.156903"
     }
   ],
-  "posts_count": 349
+  "posts_count": 350
 }
