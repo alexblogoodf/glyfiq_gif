@@ -3691,7 +3691,20 @@
       "template": 4,
       "facebook_video_id": "1169574825658177",
       "posted_at": "2026-12-24T23:03:34.647996"
+    },
+    {
+      "gif_number": 285,
+      "gif_path": "output/animation_308.gif",
+      "mp4_path": "output/animation_308.mp4",
+      "icon_names": [
+        "sleeping pillow",
+        "spa",
+        "cocktail"
+      ],
+      "template": 5,
+      "facebook_video_id": "1522117589854570",
+      "posted_at": "2026-12-25T22:03:35.387572"
     }
   ],
-  "posts_count": 284
+  "posts_count": 285
 }
