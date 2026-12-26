@@ -1403,7 +1403,19 @@
       "template": 2,
       "title": "Virus protection, Fatigue & ICU ventilator — Glyfiq Figma & Framer Plugin",
       "posted_at": "2026-12-26T17:35:27.244241"
+    },
+    {
+      "gif_number": 118,
+      "gif_path": "output/animation_118.gif",
+      "icon_names": [
+        "fatigue",
+        "ICU ventilator",
+        "artificial ventilation of the lungs"
+      ],
+      "template": 3,
+      "title": "Fatigue, ICU ventilator & Artificial ventilation of the lungs — Healthcare UI Icons",
+      "posted_at": "2026-12-26T21:37:44.886143"
     }
   ],
-  "posts_count": 117
+  "posts_count": 118
 }
