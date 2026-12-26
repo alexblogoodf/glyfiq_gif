@@ -1391,7 +1391,19 @@
       "template": 1,
       "title": "Flu, Virus protection & Fatigue — Medical & Health Icons",
       "posted_at": "2026-12-25T18:37:02.410077"
+    },
+    {
+      "gif_number": 117,
+      "gif_path": "output/animation_117.gif",
+      "icon_names": [
+        "virus protection",
+        "fatigue",
+        "ICU ventilator"
+      ],
+      "template": 2,
+      "title": "Virus protection, Fatigue & ICU ventilator — Glyfiq Figma & Framer Plugin",
+      "posted_at": "2026-12-26T17:35:27.244241"
     }
   ],
-  "posts_count": 116
+  "posts_count": 117
 }
