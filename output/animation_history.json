@@ -9247,6 +9247,22 @@
       "gif_path": "output/animation_602.gif",
       "created_at": "2026-12-25T23:16:00.391164",
       "frame_count": 3
+    },
+    {
+      "gif_number": 579,
+      "icon_ids": [
+        603,
+        604,
+        605
+      ],
+      "icon_names": [
+        "for nails",
+        "vegan beauty",
+        "beauty box"
+      ],
+      "gif_path": "output/animation_603.gif",
+      "created_at": "2026-12-26T05:16:26.752865",
+      "frame_count": 3
     }
   ]
 }
