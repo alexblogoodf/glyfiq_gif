@@ -9295,6 +9295,22 @@
       "gif_path": "output/animation_605.gif",
       "created_at": "2026-12-26T17:16:16.709218",
       "frame_count": 3
+    },
+    {
+      "gif_number": 582,
+      "icon_ids": [
+        606,
+        607,
+        608
+      ],
+      "icon_names": [
+        "deodorant",
+        "anti cellulite",
+        "bath & shower"
+      ],
+      "gif_path": "output/animation_606.gif",
+      "created_at": "2026-12-26T23:16:17.293521",
+      "frame_count": 3
     }
   ]
 }
