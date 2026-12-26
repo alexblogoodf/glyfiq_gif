@@ -3266,7 +3266,18 @@
       ],
       "template": 2,
       "posted_at": "2026-12-25T23:05:41.477218"
+    },
+    {
+      "gif_number": 298,
+      "gif_path": "output/animation_321.gif",
+      "icon_names": [
+        "ICU ventilator",
+        "oxygen mask",
+        "new normal"
+      ],
+      "template": 3,
+      "posted_at": "2026-12-26T13:05:46.076887"
     }
   ],
-  "posts_count": 297
+  "posts_count": 298
 }
