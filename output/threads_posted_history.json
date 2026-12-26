@@ -4815,7 +4815,20 @@
       "template": 4,
       "threads_post_id": "17902022577616059",
       "posted_at": "2026-12-26T19:22:27.802966"
+    },
+    {
+      "gif_number": 355,
+      "gif_path": "output/animation_378.gif",
+      "mp4_path": "output/animation_378.mp4",
+      "icon_names": [
+        "doctor on call",
+        "walking",
+        "geriatrics"
+      ],
+      "template": 5,
+      "threads_post_id": "18118979897156990",
+      "posted_at": "2026-12-26T23:22:26.385497"
     }
   ],
-  "posts_count": 354
+  "posts_count": 355
 }
