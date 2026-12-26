@@ -3277,7 +3277,18 @@
       ],
       "template": 3,
       "posted_at": "2026-12-26T13:05:46.076887"
+    },
+    {
+      "gif_number": 299,
+      "gif_path": "output/animation_322.gif",
+      "icon_names": [
+        "oxygen mask",
+        "new normal",
+        "elderly protection"
+      ],
+      "template": 4,
+      "posted_at": "2026-12-26T23:05:39.969548"
     }
   ],
-  "posts_count": 298
+  "posts_count": 299
 }
