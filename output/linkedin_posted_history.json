@@ -3383,7 +3383,19 @@
       ],
       "template": 2,
       "posted_at": "2026-12-25T23:17:38.578618"
+    },
+    {
+      "gif_number": 283,
+      "gif_path": "output/animation_306.gif",
+      "mp4_path": "output/animation_306.mp4",
+      "icon_names": [
+        "tablet",
+        "sleeplessness",
+        "sleeping pillow"
+      ],
+      "template": 3,
+      "posted_at": "2026-12-26T22:17:41.894232"
     }
   ],
-  "posts_count": 282
+  "posts_count": 283
 }
