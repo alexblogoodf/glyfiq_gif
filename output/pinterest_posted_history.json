@@ -1415,7 +1415,19 @@
       "template": 3,
       "title": "Fatigue, ICU ventilator & Artificial ventilation of the lungs — Healthcare UI Icons",
       "posted_at": "2026-12-26T21:37:44.886143"
+    },
+    {
+      "gif_number": 119,
+      "gif_path": "output/animation_119.gif",
+      "icon_names": [
+        "ICU ventilator",
+        "artificial ventilation of the lungs",
+        "fever"
+      ],
+      "template": 4,
+      "title": "ICU ventilator, Artificial ventilation of the lungs & Fever — Part of 6,000+ Medical Icons",
+      "posted_at": "2026-12-27T17:57:05.582725"
     }
   ],
-  "posts_count": 118
+  "posts_count": 119
 }
