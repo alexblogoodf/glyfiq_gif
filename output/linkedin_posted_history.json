@@ -3419,7 +3419,19 @@
       ],
       "template": 5,
       "posted_at": "2026-12-27T22:17:39.972297"
+    },
+    {
+      "gif_number": 286,
+      "gif_path": "output/animation_309.gif",
+      "mp4_path": "output/animation_309.mp4",
+      "icon_names": [
+        "spa",
+        "cocktail",
+        "microscope slides"
+      ],
+      "template": 1,
+      "posted_at": "2026-12-27T23:17:40.140104"
     }
   ],
-  "posts_count": 285
+  "posts_count": 286
 }
