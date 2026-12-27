@@ -2606,7 +2606,18 @@
       ],
       "template": 2,
       "posted_at": "2026-12-26T23:19:39.284493"
+    },
+    {
+      "gif_number": 238,
+      "gif_path": "output/animation_239.gif",
+      "icon_names": [
+        "broken arm",
+        "knee-joint",
+        "rehabilitation"
+      ],
+      "template": 3,
+      "posted_at": "2026-12-27T05:19:40.879440"
     }
   ],
-  "posts_count": 237
+  "posts_count": 238
 }
