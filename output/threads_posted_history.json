@@ -4854,7 +4854,20 @@
       "template": 2,
       "threads_post_id": "18154932352577727",
       "posted_at": "2026-12-27T19:22:25.625089"
+    },
+    {
+      "gif_number": 358,
+      "gif_path": "output/animation_381.gif",
+      "mp4_path": "output/animation_381.mp4",
+      "icon_names": [
+        "grandmother",
+        "elderly protection",
+        "communication"
+      ],
+      "template": 3,
+      "threads_post_id": "18130256176983981",
+      "posted_at": "2026-12-27T23:22:26.825868"
     }
   ],
-  "posts_count": 357
+  "posts_count": 358
 }
