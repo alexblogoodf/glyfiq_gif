@@ -4841,7 +4841,20 @@
       "template": 1,
       "threads_post_id": "18126644971985164",
       "posted_at": "2026-12-27T09:22:38.028522"
+    },
+    {
+      "gif_number": 357,
+      "gif_path": "output/animation_380.gif",
+      "mp4_path": "output/animation_380.mp4",
+      "icon_names": [
+        "geriatrics",
+        "grandmother",
+        "elderly protection"
+      ],
+      "template": 2,
+      "threads_post_id": "18154932352577727",
+      "posted_at": "2026-12-27T19:22:25.625089"
     }
   ],
-  "posts_count": 356
+  "posts_count": 357
 }
