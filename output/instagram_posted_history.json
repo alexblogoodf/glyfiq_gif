@@ -3808,7 +3808,20 @@
       "template": 3,
       "buffer_post_id": "6b304b8d3b7750b7ea355d41",
       "posted_at": "2026-12-26T23:20:51.472940"
+    },
+    {
+      "gif_number": 294,
+      "gif_path": "output/animation_317.gif",
+      "mp4_path": "output/animation_317.mp4",
+      "icon_names": [
+        "social distancing",
+        "online meeting",
+        "elbow greeting"
+      ],
+      "template": 4,
+      "buffer_post_id": "6b3164c1ff2c8162da82d48b",
+      "posted_at": "2026-12-27T19:20:40.228473"
     }
   ],
-  "posts_count": 293
+  "posts_count": 294
 }
