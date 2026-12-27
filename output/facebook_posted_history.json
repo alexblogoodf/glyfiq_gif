@@ -3756,7 +3756,20 @@
       "template": 4,
       "facebook_video_id": "1194984096309492",
       "posted_at": "2026-12-27T22:03:33.422378"
+    },
+    {
+      "gif_number": 290,
+      "gif_path": "output/animation_313.gif",
+      "mp4_path": "output/animation_313.mp4",
+      "icon_names": [
+        "thermal camera",
+        "thermal scanner C",
+        "man in mask"
+      ],
+      "template": 5,
+      "facebook_video_id": "1713597970477322",
+      "posted_at": "2026-12-27T23:03:34.625962"
     }
   ],
-  "posts_count": 289
+  "posts_count": 290
 }
