@@ -3743,7 +3743,20 @@
       "template": 3,
       "facebook_video_id": "2278270156433743",
       "posted_at": "2026-12-26T23:03:42.127048"
+    },
+    {
+      "gif_number": 289,
+      "gif_path": "output/animation_312.gif",
+      "mp4_path": "output/animation_312.mp4",
+      "icon_names": [
+        "prize",
+        "thermal camera",
+        "thermal scanner C"
+      ],
+      "template": 4,
+      "facebook_video_id": "1194984096309492",
+      "posted_at": "2026-12-27T22:03:33.422378"
     }
   ],
-  "posts_count": 288
+  "posts_count": 289
 }
