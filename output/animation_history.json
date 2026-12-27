@@ -9327,6 +9327,22 @@
       "gif_path": "output/animation_607.gif",
       "created_at": "2026-12-27T05:15:58.619859",
       "frame_count": 3
+    },
+    {
+      "gif_number": 584,
+      "icon_ids": [
+        608,
+        609,
+        610
+      ],
+      "icon_names": [
+        "bath & shower",
+        "hands & feet",
+        "oil"
+      ],
+      "gif_path": "output/animation_608.gif",
+      "created_at": "2026-12-27T11:16:04.403411",
+      "frame_count": 3
     }
   ]
 }
