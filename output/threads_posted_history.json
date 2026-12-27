@@ -4828,7 +4828,20 @@
       "template": 5,
       "threads_post_id": "18118979897156990",
       "posted_at": "2026-12-26T23:22:26.385497"
+    },
+    {
+      "gif_number": 356,
+      "gif_path": "output/animation_379.gif",
+      "mp4_path": "output/animation_379.mp4",
+      "icon_names": [
+        "walking",
+        "geriatrics",
+        "grandmother"
+      ],
+      "template": 1,
+      "threads_post_id": "18126644971985164",
+      "posted_at": "2026-12-27T09:22:38.028522"
     }
   ],
-  "posts_count": 355
+  "posts_count": 356
 }
