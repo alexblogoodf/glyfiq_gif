@@ -3299,7 +3299,18 @@
       ],
       "template": 5,
       "posted_at": "2026-12-27T13:05:52.974196"
+    },
+    {
+      "gif_number": 301,
+      "gif_path": "output/animation_324.gif",
+      "icon_names": [
+        "elderly protection",
+        "face shield",
+        "face shield & mask"
+      ],
+      "template": 1,
+      "posted_at": "2026-12-27T23:05:38.796529"
     }
   ],
-  "posts_count": 300
+  "posts_count": 301
 }
