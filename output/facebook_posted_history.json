@@ -3782,7 +3782,20 @@
       "template": 1,
       "facebook_video_id": "1844973726735471",
       "posted_at": "2026-12-28T22:03:34.064827"
+    },
+    {
+      "gif_number": 292,
+      "gif_path": "output/animation_315.gif",
+      "mp4_path": "output/animation_315.mp4",
+      "icon_names": [
+        "man in mask",
+        "woman in mask",
+        "social distancing"
+      ],
+      "template": 2,
+      "facebook_video_id": "1682664776925475",
+      "posted_at": "2026-12-28T23:03:37.537404"
     }
   ],
-  "posts_count": 291
+  "posts_count": 292
 }
