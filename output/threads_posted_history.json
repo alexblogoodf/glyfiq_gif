@@ -4880,7 +4880,20 @@
       "template": 4,
       "threads_post_id": "18113295512368960",
       "posted_at": "2026-12-28T09:22:28.090934"
+    },
+    {
+      "gif_number": 360,
+      "gif_path": "output/animation_383.gif",
+      "mp4_path": "output/animation_383.mp4",
+      "icon_names": [
+        "communication",
+        "life insurance",
+        "house cleaning"
+      ],
+      "template": 5,
+      "threads_post_id": "18457360912134385",
+      "posted_at": "2026-12-28T19:22:25.300459"
     }
   ],
-  "posts_count": 359
+  "posts_count": 360
 }
