@@ -3310,7 +3310,18 @@
       ],
       "template": 1,
       "posted_at": "2026-12-27T23:05:38.796529"
+    },
+    {
+      "gif_number": 302,
+      "gif_path": "output/animation_325.gif",
+      "icon_names": [
+        "face shield",
+        "face shield & mask",
+        "safe delivery"
+      ],
+      "template": 2,
+      "posted_at": "2026-12-28T13:06:05.410399"
     }
   ],
-  "posts_count": 301
+  "posts_count": 302
 }
