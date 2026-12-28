@@ -9359,6 +9359,22 @@
       "gif_path": "output/animation_609.gif",
       "created_at": "2026-12-27T17:16:00.412894",
       "frame_count": 3
+    },
+    {
+      "gif_number": 586,
+      "icon_ids": [
+        610,
+        611,
+        612
+      ],
+      "icon_names": [
+        "oil",
+        "scrub",
+        "soap"
+      ],
+      "gif_path": "output/animation_610.gif",
+      "created_at": "2026-12-28T05:16:24.950906",
+      "frame_count": 3
     }
   ]
 }
