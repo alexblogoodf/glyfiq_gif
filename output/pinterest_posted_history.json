@@ -1439,7 +1439,19 @@
       "template": 5,
       "title": "Artificial ventilation of the lungs, Fever & Vaccine — Which One Do You Need?",
       "posted_at": "2026-12-27T22:04:20.436646"
+    },
+    {
+      "gif_number": 121,
+      "gif_path": "output/animation_121.gif",
+      "icon_names": [
+        "fever",
+        "vaccine",
+        "airborne infection"
+      ],
+      "template": 1,
+      "title": "Fever, Vaccine & Airborne infection — Medical & Health Icons",
+      "posted_at": "2026-12-28T22:15:36.125813"
     }
   ],
-  "posts_count": 120
+  "posts_count": 121
 }
