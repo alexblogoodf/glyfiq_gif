@@ -3321,7 +3321,18 @@
       ],
       "template": 2,
       "posted_at": "2026-12-28T13:06:05.410399"
+    },
+    {
+      "gif_number": 303,
+      "gif_path": "output/animation_326.gif",
+      "icon_names": [
+        "face shield & mask",
+        "safe delivery",
+        "work from home"
+      ],
+      "template": 3,
+      "posted_at": "2026-12-28T23:05:54.973701"
     }
   ],
-  "posts_count": 302
+  "posts_count": 303
 }
