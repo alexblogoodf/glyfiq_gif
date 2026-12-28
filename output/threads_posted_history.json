@@ -4867,7 +4867,20 @@
       "template": 3,
       "threads_post_id": "18130256176983981",
       "posted_at": "2026-12-27T23:22:26.825868"
+    },
+    {
+      "gif_number": 359,
+      "gif_path": "output/animation_382.gif",
+      "mp4_path": "output/animation_382.mp4",
+      "icon_names": [
+        "elderly protection",
+        "communication",
+        "life insurance"
+      ],
+      "template": 4,
+      "threads_post_id": "18113295512368960",
+      "posted_at": "2026-12-28T09:22:28.090934"
     }
   ],
-  "posts_count": 358
+  "posts_count": 359
 }
