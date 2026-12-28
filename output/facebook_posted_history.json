@@ -3769,7 +3769,20 @@
       "template": 5,
       "facebook_video_id": "1713597970477322",
       "posted_at": "2026-12-27T23:03:34.625962"
+    },
+    {
+      "gif_number": 291,
+      "gif_path": "output/animation_314.gif",
+      "mp4_path": "output/animation_314.mp4",
+      "icon_names": [
+        "thermal scanner C",
+        "man in mask",
+        "woman in mask"
+      ],
+      "template": 1,
+      "facebook_video_id": "1844973726735471",
+      "posted_at": "2026-12-28T22:03:34.064827"
     }
   ],
-  "posts_count": 290
+  "posts_count": 291
 }
