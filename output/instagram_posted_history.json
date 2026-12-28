@@ -3847,7 +3847,20 @@
       "template": 1,
       "buffer_post_id": "6b32b642fc98c3714249cd1e",
       "posted_at": "2026-12-28T19:20:40.798384"
+    },
+    {
+      "gif_number": 297,
+      "gif_path": "output/animation_320.gif",
+      "mp4_path": "output/animation_320.mp4",
+      "icon_names": [
+        "sanitizer",
+        "ICU ventilator",
+        "oxygen mask"
+      ],
+      "template": 2,
+      "buffer_post_id": "6b32ee9287798c4a5e615578",
+      "posted_at": "2026-12-28T23:20:56.989460"
     }
   ],
-  "posts_count": 296
+  "posts_count": 297
 }
