@@ -3431,7 +3431,19 @@
       ],
       "template": 1,
       "posted_at": "2026-12-27T23:17:40.140104"
+    },
+    {
+      "gif_number": 287,
+      "gif_path": "output/animation_310.gif",
+      "mp4_path": "output/animation_310.mp4",
+      "icon_names": [
+        "cocktail",
+        "microscope slides",
+        "prize"
+      ],
+      "template": 2,
+      "posted_at": "2026-12-28T22:17:42.223746"
     }
   ],
-  "posts_count": 286
+  "posts_count": 287
 }
