@@ -9391,6 +9391,22 @@
       "gif_path": "output/animation_611.gif",
       "created_at": "2026-12-28T11:16:02.015116",
       "frame_count": 3
+    },
+    {
+      "gif_number": 588,
+      "icon_ids": [
+        612,
+        613,
+        614
+      ],
+      "icon_names": [
+        "soap",
+        "shampoo",
+        "sheet mask"
+      ],
+      "gif_path": "output/animation_612.gif",
+      "created_at": "2026-12-28T17:16:05.032496",
+      "frame_count": 3
     }
   ]
 }
