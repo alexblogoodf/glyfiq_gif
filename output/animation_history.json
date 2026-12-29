@@ -9423,6 +9423,22 @@
       "gif_path": "output/animation_613.gif",
       "created_at": "2026-12-28T23:16:07.972438",
       "frame_count": 3
+    },
+    {
+      "gif_number": 590,
+      "icon_ids": [
+        614,
+        615,
+        616
+      ],
+      "icon_names": [
+        "sheet mask",
+        "body care",
+        "hair care"
+      ],
+      "gif_path": "output/animation_614.gif",
+      "created_at": "2026-12-29T05:16:05.760326",
+      "frame_count": 3
     }
   ]
 }
