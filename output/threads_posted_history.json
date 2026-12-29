@@ -4932,7 +4932,20 @@
       "template": 3,
       "threads_post_id": "18126188224957923",
       "posted_at": "2026-12-29T19:22:26.366921"
+    },
+    {
+      "gif_number": 364,
+      "gif_path": "output/animation_387.gif",
+      "mp4_path": "output/animation_387.mp4",
+      "icon_names": [
+        "applied physics & applied mathematics",
+        "biomedical engineering",
+        "chemical engineering"
+      ],
+      "template": 4,
+      "threads_post_id": "17971689383983975",
+      "posted_at": "2026-12-29T23:22:22.289916"
     }
   ],
-  "posts_count": 363
+  "posts_count": 364
 }
