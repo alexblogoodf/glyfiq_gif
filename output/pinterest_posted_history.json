@@ -1451,7 +1451,19 @@
       "template": 1,
       "title": "Fever, Vaccine & Airborne infection — Medical & Health Icons",
       "posted_at": "2026-12-28T22:15:36.125813"
+    },
+    {
+      "gif_number": 122,
+      "gif_path": "output/animation_122.gif",
+      "icon_names": [
+        "vaccine",
+        "airborne infection",
+        "pills"
+      ],
+      "template": 2,
+      "title": "Vaccine, Airborne infection & Pills — Glyfiq Figma & Framer Plugin",
+      "posted_at": "2026-12-29T19:49:54.862958"
     }
   ],
-  "posts_count": 121
+  "posts_count": 122
 }
