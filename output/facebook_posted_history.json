@@ -3795,7 +3795,20 @@
       "template": 2,
       "facebook_video_id": "1682664776925475",
       "posted_at": "2026-12-28T23:03:37.537404"
+    },
+    {
+      "gif_number": 293,
+      "gif_path": "output/animation_316.gif",
+      "mp4_path": "output/animation_316.mp4",
+      "icon_names": [
+        "woman in mask",
+        "social distancing",
+        "online meeting"
+      ],
+      "template": 3,
+      "facebook_video_id": "1420781849992299",
+      "posted_at": "2026-12-29T22:03:32.365171"
     }
   ],
-  "posts_count": 292
+  "posts_count": 293
 }
