@@ -3873,7 +3873,20 @@
       "template": 3,
       "buffer_post_id": "6b3407c5816c717eb7440a4a",
       "posted_at": "2026-12-29T19:20:43.672178"
+    },
+    {
+      "gif_number": 299,
+      "gif_path": "output/animation_322.gif",
+      "mp4_path": "output/animation_322.mp4",
+      "icon_names": [
+        "oxygen mask",
+        "new normal",
+        "elderly protection"
+      ],
+      "template": 4,
+      "buffer_post_id": "6b344001131484acae38af4b",
+      "posted_at": "2026-12-29T23:20:39.862936"
     }
   ],
-  "posts_count": 298
+  "posts_count": 299
 }
