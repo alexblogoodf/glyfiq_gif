@@ -9471,6 +9471,22 @@
       "gif_path": "output/animation_616.gif",
       "created_at": "2026-12-29T17:15:56.657481",
       "frame_count": 3
+    },
+    {
+      "gif_number": 593,
+      "icon_ids": [
+        617,
+        618,
+        623
+      ],
+      "icon_names": [
+        "makeup",
+        "products for nails",
+        "liposuction"
+      ],
+      "gif_path": "output/animation_617.gif",
+      "created_at": "2026-12-29T23:16:11.267478",
+      "frame_count": 3
     }
   ]
 }
