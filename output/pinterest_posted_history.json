@@ -1463,7 +1463,19 @@
       "template": 2,
       "title": "Vaccine, Airborne infection & Pills — Glyfiq Figma & Framer Plugin",
       "posted_at": "2026-12-29T19:49:54.862958"
+    },
+    {
+      "gif_number": 123,
+      "gif_path": "output/animation_123.gif",
+      "icon_names": [
+        "airborne infection",
+        "pills",
+        "ICU ventilator side view"
+      ],
+      "template": 3,
+      "title": "Airborne infection, Pills & ICU ventilator side view — Healthcare UI Icons",
+      "posted_at": "2026-12-30T19:20:09.137477"
     }
   ],
-  "posts_count": 122
+  "posts_count": 123
 }
