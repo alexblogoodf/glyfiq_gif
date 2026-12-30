@@ -4945,7 +4945,20 @@
       "template": 4,
       "threads_post_id": "17971689383983975",
       "posted_at": "2026-12-29T23:22:22.289916"
+    },
+    {
+      "gif_number": 365,
+      "gif_path": "output/animation_388.gif",
+      "mp4_path": "output/animation_388.mp4",
+      "icon_names": [
+        "biomedical engineering",
+        "chemical engineering",
+        "civil engineering & engineering mechanics"
+      ],
+      "template": 5,
+      "threads_post_id": "18390642286230683",
+      "posted_at": "2026-12-30T09:22:22.781880"
     }
   ],
-  "posts_count": 364
+  "posts_count": 365
 }
