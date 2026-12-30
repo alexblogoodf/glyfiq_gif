@@ -4958,7 +4958,20 @@
       "template": 5,
       "threads_post_id": "18390642286230683",
       "posted_at": "2026-12-30T09:22:22.781880"
+    },
+    {
+      "gif_number": 366,
+      "gif_path": "output/animation_389.gif",
+      "mp4_path": "output/animation_389.mp4",
+      "icon_names": [
+        "chemical engineering",
+        "civil engineering & engineering mechanics",
+        "computer science"
+      ],
+      "template": 1,
+      "threads_post_id": "18117407441572254",
+      "posted_at": "2026-12-30T19:22:24.515036"
     }
   ],
-  "posts_count": 365
+  "posts_count": 366
 }
