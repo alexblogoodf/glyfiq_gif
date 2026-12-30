@@ -3821,7 +3821,20 @@
       "template": 4,
       "facebook_video_id": "1178189788298150",
       "posted_at": "2026-12-29T23:03:34.838762"
+    },
+    {
+      "gif_number": 295,
+      "gif_path": "output/animation_318.gif",
+      "mp4_path": "output/animation_318.mp4",
+      "icon_names": [
+        "online meeting",
+        "elbow greeting",
+        "sanitizer"
+      ],
+      "template": 5,
+      "facebook_video_id": "1760725288819421",
+      "posted_at": "2026-12-30T22:03:36.019072"
     }
   ],
-  "posts_count": 294
+  "posts_count": 295
 }
