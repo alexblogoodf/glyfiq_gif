@@ -4971,7 +4971,20 @@
       "template": 1,
       "threads_post_id": "18117407441572254",
       "posted_at": "2026-12-30T19:22:24.515036"
+    },
+    {
+      "gif_number": 367,
+      "gif_path": "output/animation_390.gif",
+      "mp4_path": "output/animation_390.mp4",
+      "icon_names": [
+        "civil engineering & engineering mechanics",
+        "computer science",
+        "earth & environmental engineering"
+      ],
+      "template": 2,
+      "threads_post_id": "17960981250034879",
+      "posted_at": "2026-12-30T23:22:25.795331"
     }
   ],
-  "posts_count": 366
+  "posts_count": 367
 }
