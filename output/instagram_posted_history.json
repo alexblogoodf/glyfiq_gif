@@ -3886,7 +3886,20 @@
       "template": 4,
       "buffer_post_id": "6b344001131484acae38af4b",
       "posted_at": "2026-12-29T23:20:39.862936"
+    },
+    {
+      "gif_number": 300,
+      "gif_path": "output/animation_323.gif",
+      "mp4_path": "output/animation_323.mp4",
+      "icon_names": [
+        "new normal",
+        "elderly protection",
+        "face shield"
+      ],
+      "template": 5,
+      "buffer_post_id": "6b3559412d966fc1e3c7fc33",
+      "posted_at": "2026-12-30T19:20:40.033487"
     }
   ],
-  "posts_count": 299
+  "posts_count": 300
 }
