@@ -3899,7 +3899,20 @@
       "template": 5,
       "buffer_post_id": "6b3559412d966fc1e3c7fc33",
       "posted_at": "2026-12-30T19:20:40.033487"
+    },
+    {
+      "gif_number": 301,
+      "gif_path": "output/animation_324.gif",
+      "mp4_path": "output/animation_324.mp4",
+      "icon_names": [
+        "elderly protection",
+        "face shield",
+        "face shield & mask"
+      ],
+      "template": 1,
+      "buffer_post_id": "6b359181897ea29066c4b272",
+      "posted_at": "2026-12-30T23:20:39.363808"
     }
   ],
-  "posts_count": 300
+  "posts_count": 301
 }
