@@ -3834,7 +3834,20 @@
       "template": 5,
       "facebook_video_id": "1760725288819421",
       "posted_at": "2026-12-30T22:03:36.019072"
+    },
+    {
+      "gif_number": 296,
+      "gif_path": "output/animation_319.gif",
+      "mp4_path": "output/animation_319.mp4",
+      "icon_names": [
+        "elbow greeting",
+        "sanitizer",
+        "ICU ventilator"
+      ],
+      "template": 1,
+      "facebook_video_id": "3296621673869920",
+      "posted_at": "2026-12-30T23:03:37.168046"
     }
   ],
-  "posts_count": 295
+  "posts_count": 296
 }
