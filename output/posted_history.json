@@ -3376,7 +3376,18 @@
       ],
       "template": 2,
       "posted_at": "2026-12-30T23:05:39.300149"
+    },
+    {
+      "gif_number": 308,
+      "gif_path": "output/animation_331.gif",
+      "icon_names": [
+        "laboratory",
+        "lab worker female",
+        "lab worker male"
+      ],
+      "template": 3,
+      "posted_at": "2026-12-31T13:05:50.030302"
     }
   ],
-  "posts_count": 307
+  "posts_count": 308
 }
