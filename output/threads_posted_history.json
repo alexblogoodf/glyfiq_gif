@@ -4984,7 +4984,20 @@
       "template": 2,
       "threads_post_id": "17960981250034879",
       "posted_at": "2026-12-30T23:22:25.795331"
+    },
+    {
+      "gif_number": 368,
+      "gif_path": "output/animation_391.gif",
+      "mp4_path": "output/animation_391.mp4",
+      "icon_names": [
+        "computer science",
+        "earth & environmental engineering",
+        "electrical engineering degrees"
+      ],
+      "template": 3,
+      "threads_post_id": "18183388558456388",
+      "posted_at": "2026-12-31T09:22:22.122207"
     }
   ],
-  "posts_count": 367
+  "posts_count": 368
 }
