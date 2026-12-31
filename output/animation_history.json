@@ -9551,6 +9551,22 @@
       "gif_path": "output/animation_625.gif",
       "created_at": "2026-12-30T23:16:03.515022",
       "frame_count": 3
+    },
+    {
+      "gif_number": 598,
+      "icon_ids": [
+        627,
+        628,
+        629
+      ],
+      "icon_names": [
+        "botulinum toxin",
+        "laser hair removal",
+        "abdominoplasty"
+      ],
+      "gif_path": "output/animation_627.gif",
+      "created_at": "2026-12-31T05:15:54.266566",
+      "frame_count": 3
     }
   ]
 }
