@@ -3912,7 +3912,20 @@
       "template": 1,
       "buffer_post_id": "6b359181897ea29066c4b272",
       "posted_at": "2026-12-30T23:20:39.363808"
+    },
+    {
+      "gif_number": 302,
+      "gif_path": "output/animation_325.gif",
+      "mp4_path": "output/animation_325.mp4",
+      "icon_names": [
+        "face shield",
+        "face shield & mask",
+        "safe delivery"
+      ],
+      "template": 2,
+      "buffer_post_id": "6b36aabebb0f54f22d0a90ad",
+      "posted_at": "2026-12-31T19:20:36.582100"
     }
   ],
-  "posts_count": 301
+  "posts_count": 302
 }
