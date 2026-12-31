@@ -3860,7 +3860,20 @@
       "template": 2,
       "facebook_video_id": "1848667923019651",
       "posted_at": "2026-12-31T22:03:33.426415"
+    },
+    {
+      "gif_number": 298,
+      "gif_path": "output/animation_321.gif",
+      "mp4_path": "output/animation_321.mp4",
+      "icon_names": [
+        "ICU ventilator",
+        "oxygen mask",
+        "new normal"
+      ],
+      "template": 3,
+      "facebook_video_id": "1915707246121677",
+      "posted_at": "2026-12-31T23:03:28.510958"
     }
   ],
-  "posts_count": 297
+  "posts_count": 298
 }
