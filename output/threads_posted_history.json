@@ -5010,7 +5010,20 @@
       "template": 4,
       "threads_post_id": "18134582254857302",
       "posted_at": "2026-12-31T19:22:21.457542"
+    },
+    {
+      "gif_number": 370,
+      "gif_path": "output/animation_393.gif",
+      "mp4_path": "output/animation_393.mp4",
+      "icon_names": [
+        "electrical engineering degrees",
+        "industrial engineering & operations research",
+        "mechanical engineering"
+      ],
+      "template": 5,
+      "threads_post_id": "17967946668275566",
+      "posted_at": "2026-12-31T23:22:25.757672"
     }
   ],
-  "posts_count": 369
+  "posts_count": 370
 }
