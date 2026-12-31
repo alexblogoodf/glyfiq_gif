@@ -3925,7 +3925,20 @@
       "template": 2,
       "buffer_post_id": "6b36aabebb0f54f22d0a90ad",
       "posted_at": "2026-12-31T19:20:36.582100"
+    },
+    {
+      "gif_number": 303,
+      "gif_path": "output/animation_326.gif",
+      "mp4_path": "output/animation_326.mp4",
+      "icon_names": [
+        "face shield & mask",
+        "safe delivery",
+        "work from home"
+      ],
+      "template": 3,
+      "buffer_post_id": "6b36e2ffe2ea5b48368db7fd",
+      "posted_at": "2026-12-31T23:20:37.306187"
     }
   ],
-  "posts_count": 302
+  "posts_count": 303
 }
