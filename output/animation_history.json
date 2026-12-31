@@ -9599,6 +9599,22 @@
       "gif_path": "output/animation_629.gif",
       "created_at": "2026-12-31T17:16:07.150070",
       "frame_count": 3
+    },
+    {
+      "gif_number": 601,
+      "icon_ids": [
+        630,
+        631,
+        632
+      ],
+      "icon_names": [
+        "spider vein treatment",
+        "removal tattoos",
+        "gynecomastia"
+      ],
+      "gif_path": "output/animation_630.gif",
+      "created_at": "2026-12-31T23:15:55.681974",
+      "frame_count": 3
     }
   ]
 }
