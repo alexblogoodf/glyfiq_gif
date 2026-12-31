@@ -4997,7 +4997,20 @@
       "template": 3,
       "threads_post_id": "18183388558456388",
       "posted_at": "2026-12-31T09:22:22.122207"
+    },
+    {
+      "gif_number": 369,
+      "gif_path": "output/animation_392.gif",
+      "mp4_path": "output/animation_392.mp4",
+      "icon_names": [
+        "earth & environmental engineering",
+        "electrical engineering degrees",
+        "industrial engineering & operations research"
+      ],
+      "template": 4,
+      "threads_post_id": "18134582254857302",
+      "posted_at": "2026-12-31T19:22:21.457542"
     }
   ],
-  "posts_count": 368
+  "posts_count": 369
 }
