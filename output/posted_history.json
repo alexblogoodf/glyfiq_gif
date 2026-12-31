@@ -3387,7 +3387,18 @@
       ],
       "template": 3,
       "posted_at": "2026-12-31T13:05:50.030302"
+    },
+    {
+      "gif_number": 309,
+      "gif_path": "output/animation_332.gif",
+      "icon_names": [
+        "lab worker female",
+        "lab worker male",
+        "testing billing"
+      ],
+      "template": 4,
+      "posted_at": "2026-12-31T23:05:36.179749"
     }
   ],
-  "posts_count": 308
+  "posts_count": 309
 }
