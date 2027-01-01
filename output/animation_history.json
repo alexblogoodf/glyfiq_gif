@@ -9615,6 +9615,22 @@
       "gif_path": "output/animation_630.gif",
       "created_at": "2026-12-31T23:15:55.681974",
       "frame_count": 3
+    },
+    {
+      "gif_number": 602,
+      "icon_ids": [
+        631,
+        632,
+        633
+      ],
+      "icon_names": [
+        "removal tattoos",
+        "gynecomastia",
+        "hair replacement"
+      ],
+      "gif_path": "output/animation_631.gif",
+      "created_at": "2027-01-01T05:16:28.309622",
+      "frame_count": 3
     }
   ]
 }
