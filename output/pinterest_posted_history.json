@@ -1487,7 +1487,19 @@
       "template": 4,
       "title": "Pills, ICU ventilator side view & Headache — Part of 6,000+ Medical Icons",
       "posted_at": "2026-12-31T19:43:30.815737"
+    },
+    {
+      "gif_number": 125,
+      "gif_path": "output/animation_125.gif",
+      "icon_names": [
+        "ICU ventilator side view",
+        "headache",
+        "working fatigue"
+      ],
+      "template": 5,
+      "title": "ICU ventilator side view, Headache & Working fatigue — Which One Do You Need?",
+      "posted_at": "2027-01-01T19:41:58.834011"
     }
   ],
-  "posts_count": 124
+  "posts_count": 125
 }
