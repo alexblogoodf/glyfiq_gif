@@ -3886,7 +3886,20 @@
       "template": 4,
       "facebook_video_id": "1548116613891026",
       "posted_at": "2027-01-01T22:03:26.511882"
+    },
+    {
+      "gif_number": 300,
+      "gif_path": "output/animation_323.gif",
+      "mp4_path": "output/animation_323.mp4",
+      "icon_names": [
+        "new normal",
+        "elderly protection",
+        "face shield"
+      ],
+      "template": 5,
+      "facebook_video_id": "1047205211794214",
+      "posted_at": "2027-01-01T23:03:30.848002"
     }
   ],
-  "posts_count": 299
+  "posts_count": 300
 }
