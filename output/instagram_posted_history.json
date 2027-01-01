@@ -3938,7 +3938,20 @@
       "template": 3,
       "buffer_post_id": "6b36e2ffe2ea5b48368db7fd",
       "posted_at": "2026-12-31T23:20:37.306187"
+    },
+    {
+      "gif_number": 304,
+      "gif_path": "output/animation_327.gif",
+      "mp4_path": "output/animation_327.mp4",
+      "icon_names": [
+        "safe delivery",
+        "work from home",
+        "thermal scaner F"
+      ],
+      "template": 4,
+      "buffer_post_id": "6b37fc3e4ded4d9c911c6b17",
+      "posted_at": "2027-01-01T19:20:36.895991"
     }
   ],
-  "posts_count": 303
+  "posts_count": 304
 }
