@@ -3873,7 +3873,20 @@
       "template": 3,
       "facebook_video_id": "1915707246121677",
       "posted_at": "2026-12-31T23:03:28.510958"
+    },
+    {
+      "gif_number": 299,
+      "gif_path": "output/animation_322.gif",
+      "mp4_path": "output/animation_322.mp4",
+      "icon_names": [
+        "oxygen mask",
+        "new normal",
+        "elderly protection"
+      ],
+      "template": 4,
+      "facebook_video_id": "1548116613891026",
+      "posted_at": "2027-01-01T22:03:26.511882"
     }
   ],
-  "posts_count": 298
+  "posts_count": 299
 }
