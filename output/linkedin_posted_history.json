@@ -3539,7 +3539,19 @@
       ],
       "template": 5,
       "posted_at": "2027-01-01T22:17:34.477201"
+    },
+    {
+      "gif_number": 296,
+      "gif_path": "output/animation_319.gif",
+      "mp4_path": "output/animation_319.mp4",
+      "icon_names": [
+        "elbow greeting",
+        "sanitizer",
+        "ICU ventilator"
+      ],
+      "template": 1,
+      "posted_at": "2027-01-01T23:17:52.546169"
     }
   ],
-  "posts_count": 295
+  "posts_count": 296
 }
