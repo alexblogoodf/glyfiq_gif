@@ -2892,7 +2892,18 @@
       ],
       "template": 3,
       "posted_at": "2027-01-02T11:19:48.882595"
+    },
+    {
+      "gif_number": 264,
+      "gif_path": "output/animation_287.gif",
+      "icon_names": [
+        "stress at work",
+        "rejected briefcase",
+        "accepted briefcase"
+      ],
+      "template": 4,
+      "posted_at": "2027-01-02T17:19:39.203613"
     }
   ],
-  "posts_count": 263
+  "posts_count": 264
 }
