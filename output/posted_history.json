@@ -3420,7 +3420,18 @@
       ],
       "template": 1,
       "posted_at": "2027-01-01T23:05:36.430746"
+    },
+    {
+      "gif_number": 312,
+      "gif_path": "output/animation_335.gif",
+      "icon_names": [
+        "proforma",
+        "license certification",
+        "validation training"
+      ],
+      "template": 2,
+      "posted_at": "2027-01-02T13:05:34.916935"
     }
   ],
-  "posts_count": 311
+  "posts_count": 312
 }
