@@ -9695,6 +9695,22 @@
       "gif_path": "output/animation_635.gif",
       "created_at": "2027-01-02T05:15:58.131879",
       "frame_count": 3
+    },
+    {
+      "gif_number": 607,
+      "icon_ids": [
+        636,
+        637,
+        638
+      ],
+      "icon_names": [
+        "abscess brodie",
+        "abdominal abscess",
+        "brain abscess"
+      ],
+      "gif_path": "output/animation_636.gif",
+      "created_at": "2027-01-02T11:15:57.723880",
+      "frame_count": 3
     }
   ]
 }
