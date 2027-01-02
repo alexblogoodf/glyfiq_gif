@@ -5062,7 +5062,20 @@
       "template": 3,
       "threads_post_id": "18132233662804495",
       "posted_at": "2027-01-01T23:22:19.447591"
+    },
+    {
+      "gif_number": 374,
+      "gif_path": "output/animation_397.gif",
+      "mp4_path": "output/animation_397.mp4",
+      "icon_names": [
+        "liver",
+        "prostate gland",
+        "skull"
+      ],
+      "template": 4,
+      "threads_post_id": "18346493764261543",
+      "posted_at": "2027-01-02T09:22:20.396221"
     }
   ],
-  "posts_count": 373
+  "posts_count": 374
 }
