@@ -9711,6 +9711,22 @@
       "gif_path": "output/animation_636.gif",
       "created_at": "2027-01-02T11:15:57.723880",
       "frame_count": 3
+    },
+    {
+      "gif_number": 608,
+      "icon_ids": [
+        637,
+        638,
+        639
+      ],
+      "icon_names": [
+        "abdominal abscess",
+        "brain abscess",
+        "lung abscess"
+      ],
+      "gif_path": "output/animation_637.gif",
+      "created_at": "2027-01-02T17:15:54.694655",
+      "frame_count": 3
     }
   ]
 }
