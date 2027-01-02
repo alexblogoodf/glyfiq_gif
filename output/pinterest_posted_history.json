@@ -1499,7 +1499,19 @@
       "template": 5,
       "title": "ICU ventilator side view, Headache & Working fatigue — Which One Do You Need?",
       "posted_at": "2027-01-01T19:41:58.834011"
+    },
+    {
+      "gif_number": 126,
+      "gif_path": "output/animation_126.gif",
+      "icon_names": [
+        "headache",
+        "working fatigue",
+        "burnout head"
+      ],
+      "template": 1,
+      "title": "Headache, Working fatigue & Burnout head — Medical & Health Icons",
+      "posted_at": "2027-01-02T18:08:12.085358"
     }
   ],
-  "posts_count": 125
+  "posts_count": 126
 }
